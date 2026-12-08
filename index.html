@@ -410,682 +410,201 @@
       .outlet{padding:20px}
     }
   </style>
+  <style id="editorial-redesign">
+
+:root{--ink:#172a3d;--muted:#536476;--line:#d5dde3;--soft:#f6f7f8;--accent:#24577b;--accent-dark:#102b43;--max:1240px;--paper:#fbfaf7}
+body{line-height:1.55;background:#fff} .wrap{width:min(var(--max),calc(100% - 64px))}
+.topbar{background:#fff;backdrop-filter:none}.nav{min-height:54px;gap:20px}.navlinks{gap:12px}.navlinks a{font-size:.77rem}.brand{font-size:.91rem}
+header.hero{padding:30px 0 23px;background:var(--paper);border-bottom:1px solid var(--line)}
+.hero-main{display:grid;grid-template-columns:180px minmax(0,1fr);gap:30px;align-items:start}.portrait-wrap{margin:0;max-width:none}.portrait{width:100%;height:auto;box-shadow:none;border:1px solid #c5cdd3}
+.hero-copy{min-width:0}.eyebrow{font-size:.69rem;margin-bottom:8px;letter-spacing:.14em}.eyebrow::before{width:20px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.15rem,4.2vw,3.8rem);font-weight:500;line-height:1.04;letter-spacing:-.043em;max-width:none;color:var(--accent-dark)}
+.hero h2{font-size:clamp(1.05rem,2vw,1.42rem);margin:7px 0 0;font-weight:600;letter-spacing:-.015em}.hero-about{padding:0;margin-top:12px;scroll-margin-top:78px}.about-heading{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}.about-heading .section-number{margin:0;font-size:.67rem}.about-heading .section-intro{font-size:.78rem}.bio{font-size:.9rem;max-width:none;line-height:1.53}.bio p{margin:0 0 7px}.bio p:last-child{margin:0}.fields{margin:15px 0 0;font-size:.82rem;max-width:none;color:#40566c}.lede{margin:5px 0 0;font-size:.83rem;max-width:none;color:var(--muted)}
+.stats{margin-top:13px;padding-top:10px;display:grid;grid-template-columns:max-content max-content minmax(0,1fr);gap:10px 24px;font-size:.78rem}.stats strong{font-family:Georgia,serif;font-size:1.48rem;font-weight:500;color:var(--accent-dark)}.stats span:last-child{font-size:.75rem;align-self:center}
+.section{padding:43px 0;scroll-margin-top:75px}.section.soft{background:#f7f8f9}.portfolio-index{padding:27px 0 30px;background:#fff}.index-heading{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--accent-dark);padding-bottom:10px}.index-heading .section-number{margin:0}.index-heading h3{font-size:1.7rem}h3{font-family:Georgia,'Times New Roman',serif;font-weight:500;color:var(--accent-dark);letter-spacing:-.025em;font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.13}.index-subhead{font-size:1rem;margin:14px 0 8px;color:var(--accent-dark);font-weight:700}.topic-index{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}.topic-column{min-width:0}.topic-link{display:grid;grid-template-columns:25px minmax(0,1fr) 18px;gap:8px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line);font-size:.91rem;color:var(--accent-dark);text-decoration:none;font-weight:650}.topic-link:hover,.publisher-link:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.index-num,.topic-arrow{font-size:.7rem;color:var(--muted);font-variant-numeric:tabular-nums}.topic-arrow{text-align:right}.outlet-subhead{margin-top:20px}.index-help{font-size:.79rem;color:var(--muted);margin:0 0 9px}.publisher-index{columns:4;column-gap:28px;column-rule:1px solid var(--line)}.publisher-link{display:block;break-inside:avoid;padding:4px 0;font-size:.86rem;font-weight:600;line-height:1.25;text-decoration:none;color:var(--accent-dark);overflow-wrap:anywhere}.publisher-link[aria-expanded=true]{text-decoration:underline;color:var(--accent)}.secondary-mark{font-size:.73rem;color:var(--muted);font-weight:400}.outlet-results{margin-top:18px;border:1px solid var(--line);padding:19px;background:var(--paper);scroll-margin-top:76px}.results-head{display:flex;gap:12px;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--accent-dark);padding-bottom:8px}.results-head h4{margin:0;font-family:Georgia,serif;font-size:1.4rem;color:var(--accent-dark)}#close-outlet{background:#fff;border:1px solid #b1bdc7;padding:6px 12px;color:var(--accent-dark);font:inherit;font-size:.8rem;cursor:pointer}#outlet-result-list h5{margin:18px 0 0;font-size:.84rem;color:var(--muted)}#outlet-result-list .work-entry{padding:13px 0}#outlet-result-list .result-context{font-size:.74rem;color:var(--muted);margin-top:5px}#outlet-result-list .book-result{padding:12px 0;border-bottom:1px solid var(--line);font-weight:650}
+.section-head{display:block;margin-bottom:20px;border-bottom:2px solid var(--accent-dark);padding-bottom:15px}.section-number{font-size:.72rem;letter-spacing:.12em;margin-bottom:7px}.section-intro{font-size:.89rem;margin-top:7px;max-width:950px}.editorial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px;row-gap:0}.work-entry{padding:17px 0 18px;border-bottom:1px solid var(--line);min-width:0;scroll-margin-top:83px;overflow-wrap:anywhere}.work-title{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:1.22rem;font-weight:500;line-height:1.29;color:var(--accent-dark)}.work-title .article-title{font:inherit;color:inherit;line-height:inherit}.work-meta{margin-top:7px;display:flex;flex-wrap:wrap;gap:5px 12px;align-items:baseline}.work-outlet{font-size:.85rem;font-weight:750;color:#254d6a}.work-kind,.work-meta .badge{font-size:.74rem;color:var(--muted);background:none;letter-spacing:0;text-transform:none;font-weight:500;padding:0;margin:0;border-radius:0}.work-notes .placement{margin-top:6px;line-height:1.5;font-size:.81rem}.placement a{font-weight:600;text-decoration:underline;text-underline-offset:2px}#media .work-entry:first-child{grid-column:1/-1;background:#eef2f5;padding:20px 24px;margin-bottom:4px;border:1px solid #d5dfe6}#media .work-entry:first-child .work-title{font-size:1.45rem}.blog-heading{grid-column:1/-1;margin:24px 0 0;padding:10px 0;border-bottom:1px solid var(--accent-dark);font-size:1rem;color:var(--accent-dark)}.book-groups{gap:36px}.book-group{border-radius:0;box-shadow:none;padding:18px 22px}.book-group h4{font-family:Georgia,serif;font-weight:500;font-size:1.25rem}.book-list li{padding:12px 0;scroll-margin-top:80px}.book-list a{font-size:.95rem}.amazon-link{border-radius:0}.footrow{font-size:.8rem}footer{padding:24px 0 32px}
+@media(max-width:1020px){.nav{flex-wrap:wrap;padding:9px 0;gap:6px}.navlinks{justify-content:flex-start}.publisher-index{columns:3}.hero-main{grid-template-columns:155px 1fr;gap:23px}.stats{grid-template-columns:1fr 1fr}.stats span:last-child{grid-column:1/-1}.section,main section,.work-entry{scroll-margin-top:100px}}
+@media(max-width:700px){.wrap{width:calc(100% - 32px)}.topbar{position:static}.nav{padding:10px 0}.navlinks{gap:8px 13px}.navlinks a{font-size:.76rem}header.hero{padding:20px 0}.hero-main{display:block}.portrait-wrap{float:right;width:112px;margin:0 0 10px 15px}.hero-copy{display:block}.hero-main:after{content:'';display:block;clear:both}.hero h2{font-size:1.08rem}.bio{font-size:.86rem}.about-heading{display:block}.about-heading .section-intro{display:block}.stats{grid-template-columns:1fr;gap:3px}.stats span:last-child{grid-column:auto}.fields{margin-top:10px}.topic-index,.editorial-grid,.book-groups{grid-template-columns:1fr;gap:0}.publisher-index{columns:2;column-gap:22px}.publisher-link{font-size:.81rem}.index-heading{gap:5px}.index-heading h3{font-size:1.5rem}.section{padding:29px 0}.work-title{font-size:1.16rem}#media .work-entry:first-child{padding:15px}.book-groups{gap:12px}.section,main section,.work-entry,.book-list li,.hero-about{scroll-margin-top:12px}.outlet-results{scroll-margin-top:10px}.results-head h4{font-size:1.18rem}}
+@media(min-width:1021px){
+header.hero{padding:21px 0 17px}.hero-main{grid-template-columns:154px minmax(0,1fr);gap:24px}.eyebrow{margin-bottom:3px}.hero h1{font-size:clamp(2.4rem,3.55vw,3.1rem)}.hero h2{margin-top:4px;font-size:1.28rem}.hero-about{margin-top:9px}.bio{line-height:1.44}.bio p{margin-bottom:5px}.fields{margin-top:10px}.lede{margin-top:3px}.stats{margin-top:8px;padding-top:6px}.portfolio-index{padding:19px 0 23px}.index-heading{padding-bottom:6px}.index-subhead{margin:11px 0 4px}.topic-link{padding:5px 0;line-height:1.35}.outlet-subhead{margin-top:14px}.index-help{margin-bottom:6px}.publisher-link{padding:3px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  </style>
 </head>
-
 <body>
-  <div class="topbar">
-    <div class="wrap nav">
-      <a class="brand" href="#top">Professor David Adler</a>
-      <nav class="navlinks" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#media">Recognition</a>
-        <a href="#thought-leadership">Oncology</a>
-        <a href="#policy">Policy</a>
-        <a href="#biotech">Biotechnology</a>
-        <a href="#business">Business</a>
-        <a href="#commentary">Commentary</a>
-        <a href="#announcements">News</a>
-        <a href="#books">Books</a>
-      </nav>
-    </div>
-  </div>
+<div class="topbar">
+<div class="wrap nav">
+<a class="brand" href="#top">Professor David Adler</a>
+<nav aria-label="Primary navigation" class="navlinks"><a href="#about">About</a><a href="#portfolio-index">Browse</a><a href="#media">Recognition</a><a href="#thought-leadership">Oncology</a><a href="#policy">Policy</a><a href="#biotech">Biotechnology</a><a href="#commentary">International affairs</a><a href="#business">Business</a><a href="#books">Books</a><a href="#announcements">News</a></nav>
+</div>
+</div>
+<header class="hero" id="top">
+<div class="wrap"><div class="hero-main"><figure class="portrait-wrap">
+<img alt="Professor David Adler" class="portrait" height="1402" src="professor-david-adler.png" width="1122"/>
+</figure><div class="hero-copy"><div class="eyebrow">2026 Record</div><h1>Professor David Adler</h1><h2>2026 Publications, Media &amp; Books</h2><section class="hero-about" id="about"><div class="about-heading"><span class="section-number">About</span><p class="section-intro">Professional context for the 2026 publication record.</p></div><div class="bio">
+<p><strong>Professor David Adler</strong> is Chief Scientific &amp; Medical Officer of the PATHORA Institute of Pathology &amp; Tissue Medicine. He is a senior pharmaceutical leader in oncology drug development and translational medicine with over 15 years of experience, including a decade in senior leadership at Bayer AG’s Global Oncology Clinical Development organization.</p>
+<p>He holds academic appointments at the Hebrew University of Jerusalem, Ben-Gurion University of the Negev, and the University of Bonn. He also serves as Honorary Adjunct Faculty at Maryam Abacha American University of Nigeria.</p>
+<p>His work focuses on the strategic decisions that shape the path from scientific discovery through clinical development and influence whether promising innovations ultimately become medicines.</p>
+</div></section></div></div>
 
-  <header class="hero" id="top">
-    <div class="wrap">
-      <div class="eyebrow">2026 Record</div>
-      <h1>Professor David Adler</h1>
-      <h2>2026 Publications, Media &amp; Books</h2>
-      <p class="fields">Oncology Clinical Drug Development · Cancer Research · R&amp;D Strategy · Health &amp; Science Policy · Biotechnology · Business &amp; Decision-Making</p>
-      <p class="lede">A focused record of Professor David Adler&#39;s 2026 publications, thought leadership, independent media coverage and books across medicine, biotechnology, science policy and business strategy.</p>
-      <div class="stats" aria-label="Publication overview">
-        <span><strong>101</strong> primary publications, media items &amp; books</span>
-        <span><strong>44</strong> primary outlets &amp; platforms</span>
-        <span>Translations, republications and secondary coverage are noted without double-counting the original work.</span>
-      </div>
-    </div>
-  </header>
 
-  <main>
 
-<section class="section" id="about">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">About</span>
-            <h3>Professor David Adler</h3>
-          </div>
-          <p class="section-intro">Professional context for the 2026 publication record.</p>
-        </div>
+<p class="fields">Oncology Clinical Drug Development · Cancer Research · R&amp;D Strategy · Health &amp; Science Policy · Biotechnology · Business &amp; Decision-Making</p>
+<p class="lede">A focused record of Professor David Adler's 2026 publications, thought leadership, independent media coverage and books across medicine, biotechnology, science policy and business strategy.</p>
+<div aria-label="Publication overview" class="stats">
+<span><strong>101</strong> primary publications, media items &amp; books</span>
+<span><strong>44</strong> primary outlets &amp; platforms</span>
+<span>Translations, republications and secondary coverage are noted without double-counting the original work.</span>
+</div>
+</div>
+</header>
+<main><section class="portfolio-index section" id="portfolio-index"><div class="wrap"><div class="index-heading"><span class="section-number">Publication &amp; Media Index</span><h3>Explore the Portfolio</h3></div><h4 class="index-subhead">Browse by Topic &amp; Contribution Type</h4><div class="topic-index"><div class="topic-column"><a class="topic-link" href="#media"><span class="index-num">01</span><span>External Recognition &amp; Media Coverage</span><span aria-hidden="true" class="topic-arrow">↘</span></a><a class="topic-link" href="#thought-leadership"><span class="index-num">02</span><span>Oncology Drug Development &amp; Translational Medicine</span><span aria-hidden="true" class="topic-arrow">↘</span></a><a class="topic-link" href="#policy"><span class="index-num">03</span><span>Health, Pharmaceutical &amp; Research Policy</span><span aria-hidden="true" class="topic-arrow">↘</span></a><a class="topic-link" href="#biotech"><span class="index-num">04</span><span>Biotechnology Industry &amp; Emerging Technologies</span><span aria-hidden="true" class="topic-arrow">↘</span></a></div><div class="topic-column"><a class="topic-link" href="#commentary"><span class="index-num">05</span><span>International Affairs, Diplomacy &amp; Economic Cooperation</span><span aria-hidden="true" class="topic-arrow">↘</span></a><a class="topic-link" href="#business"><span class="index-num">06</span><span>Business Leadership &amp; Decision-Making</span><span aria-hidden="true" class="topic-arrow">↘</span></a><a class="topic-link" href="#books"><span class="index-num">07</span><span>Authored Books</span><span aria-hidden="true" class="topic-arrow">↘</span></a><a class="topic-link" href="#announcements"><span class="index-num">08</span><span>News &amp; Announcements</span><span aria-hidden="true" class="topic-arrow">↘</span></a></div></div><h4 class="index-subhead outlet-subhead">Browse by Publication &amp; Media Outlet</h4><p class="index-help">Select an outlet to see its associated contributions, or continue scrolling to the complete portfolio. An asterisk (*) indicates an outlet appearing only in supplementary coverage, republications or translations.</p><div class="publisher-index"><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="STAT" href="#work-028">STAT</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Scientist" href="#work-003">The Scientist</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="International Journal of Oncology" href="#work-001">International Journal of Oncology</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Medicine Maker" href="#work-018">The Medicine Maker</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Applied Clinical Trials" href="#work-002">Applied Clinical Trials</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="EACR Magazine / The Cancer Researcher" href="#work-017">EACR Magazine / The Cancer Researcher</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Clinical Leader" href="#work-006">Clinical Leader</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Life Science Leader" href="#work-024">Life Science Leader</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Newsweek" href="#work-004">Newsweek</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Globes" href="#work-049">Globes</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="LSE Impact of Social Sciences" href="#work-029">LSE Impact of Social Sciences</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="RealClearScience" href="#work-019">RealClearScience</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="DDW Online" href="#work-009">DDW Online</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="pharmaphorum" href="#work-026">pharmaphorum</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Ynet News" href="#work-007">Ynet News</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Jerusalem Post" href="#work-054">The Jerusalem Post</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Jerusalem Strategic Tribune" href="#work-056">The Jerusalem Strategic Tribune</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The European Business Review" href="#work-078">The European Business Review</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Washington Examiner" href="#work-030">Washington Examiner</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Well News" href="#work-037">The Well News</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Health Services Daily" href="#work-072">Health Services Daily</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Middle East Health" href="#work-008">Middle East Health</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The CEO Magazine" href="#work-080">The CEO Magazine</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="DC Journal / InsideSources" href="#work-041">DC Journal / InsideSources</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Clinical Lab Products" href="#work-027">Clinical Lab Products</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Makronom" href="#work-043">Makronom</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Sun" href="#work-010">The Sun</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Australian Jewish News" href="#work-073">The Australian Jewish News</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Jewish Independent" href="#work-046">The Jewish Independent</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="J-Wire" href="#work-045">J-Wire</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="JNS" href="#work-062">JNS</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Algemeiner" href="#work-058">The Algemeiner</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Jewish Journal" href="#work-059">Jewish Journal</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="NuclioNews" href="#work-077">NuclioNews</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Daily Montanan" href="#work-044">Daily Montanan</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Authority Magazine" href="#work-014">Authority Magazine</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Times of Israel" href="#work-081">The Times of Israel</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Vietnam.vn" href="#work-011">Vietnam.vn</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Pamfleti (Albania)" href="#work-012">Pamfleti (Albania)</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Somaliland Post" href="#work-013">Somaliland Post</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="BioRegio STERN" href="#work-015">BioRegio STERN</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Winn Publications" href="#work-016">Winn Publications</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="BioSpace" href="#work-090">BioSpace</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Amazon" href="#book-01">Amazon</a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Die Welt" href="#work-004">Die Welt<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="KFF Health News" href="#work-028">KFF Health News<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Reagan-Udall Foundation for the FDA" href="#work-041">Reagan-Udall Foundation for the FDA<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Drug Discovery Online" href="#work-006">Drug Discovery Online<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Qazinform — Kazakhstan’s National News Agency" href="#work-055">Qazinform — Kazakhstan’s National News Agency<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="ScienceGeist" href="#work-029">ScienceGeist<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="PDA" href="#work-024">PDA<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Yahoo Finance" href="#work-044">Yahoo Finance<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Frankfurter Rundschau" href="#work-004">Frankfurter Rundschau<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Münchner Merkur" href="#work-004">Münchner Merkur<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="AOL" href="#work-004">AOL<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="BuzzFeed Germany" href="#work-004">BuzzFeed Germany<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Antigo Journal" href="#work-041">Antigo Journal<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="CIVL" href="#work-044">CIVL<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Consulate General of Israel in Guayaquil" href="#work-007">Consulate General of Israel in Guayaquil<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Europe Says" href="#work-078">Europe Says<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Herencia Genética y Enfermedad" href="#work-007">Herencia Genética y Enfermedad<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="JBizNews" href="#work-054">JBizNews<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Kthjell (Albania)" href="#work-012">Kthjell (Albania)<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="MedPath" href="#work-022">MedPath<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="News From The States" href="#work-044">News From The States<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="OPACC" href="#work-022">OPACC<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Reunion ’69 (Dziś Miś) — Polish-Jewish Diaspora Platform" href="#work-058">Reunion ’69 (Dziś Miś) — Polish-Jewish Diaspora Platform<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="The Arabic Times" href="#work-008">The Arabic Times<span class="secondary-mark"> *</span></a><a aria-controls="outlet-results" aria-expanded="false" class="publisher-link" data-publisher="Where Is Alvar — Abu Dhabi Life Sciences Research" href="#work-071">Where Is Alvar — Abu Dhabi Life Sciences Research<span class="secondary-mark"> *</span></a></div><section aria-labelledby="outlet-result-title" class="outlet-results" hidden="" id="outlet-results"><div class="results-head"><h4 id="outlet-result-title" tabindex="-1"></h4><button id="close-outlet" type="button">Close results</button></div><div id="outlet-result-list"></div></section></div></section>
 
-        <div class="about-grid">
-          <figure class="portrait-wrap">
-            <img class="portrait" src="professor-david-adler.png" alt="Professor David Adler" width="1122" height="1402">
-          </figure>
 
-          <div class="bio">
-            <p><strong>Professor David Adler</strong> is Chief Scientific &amp; Medical Officer of the PATHORA Institute of Pathology &amp; Tissue Medicine. He is a senior pharmaceutical leader in oncology drug development and translational medicine with over 15 years of experience, including a decade in senior leadership at Bayer AG’s Global Oncology Clinical Development organization.</p>
 
-            <p>He holds academic appointments at the Hebrew University of Jerusalem, Ben-Gurion University of the Negev, and the University of Bonn. He also serves as Honorary Adjunct Faculty at Maryam Abacha American University of Nigeria.</p>
 
-            <p>His work focuses on the strategic decisions that shape the path from scientific discovery through clinical development and influence whether promising innovations ultimately become medicines.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+
+
+
+
 
 <section class="section soft" id="media">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">01 · External Recognition</span>
-            <h3>Interviews, Expert Commentary &amp; Independent Media Coverage</h3>
-          </div>
-          <p class="section-intro">Independent interviews, expert commentary, journal recognition and media coverage reflecting external interest in Professor Adler’s work and expertise.</p>
-        </div>
-
-        <div class="outlet-grid">
-          <article class="outlet full">
-            <div class="outlet-name">International Journal of Oncology <span class="badge">Journal cover feature</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.spandidos-publications.com/COVER_LEGENDS/ijo_69_5_cover_legend.pdf" target="_blank" rel="noopener noreferrer">Professor David Adler — Cover Feature &amp; Profile</a>
-                <div class="placement">Featured on the cover of Volume 69, Issue 5 (November 2026), accompanied by a two-page cover profile highlighting his career in oncology drug development, translational medicine, academic work and the advancement of scientific discoveries toward clinical development. <a href="https://www.spandidos-publications.com/ijo/69/5" target="_blank" rel="noopener noreferrer">View the November 2026 issue</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">Applied Clinical Trials <span class="badge">Interview</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.appliedclinicaltrialsonline.com/view/how-oncology-teams-decide-continue-change-course-stop-program-professor-david-adler-pathora" target="_blank" rel="noopener noreferrer">How Oncology Teams Decide to Continue, Change Course, or Stop a Program: Professor David Adler, PATHORA</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">The Scientist <span class="badge">Media coverage</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.the-scientist.com/a-new-course-bridges-the-gap-between-discovery-and-drug-development-75003" target="_blank" rel="noopener noreferrer">A New Initiative Bridges the Gap Between Discovery and Drug Development</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Newsweek <span class="badge">Expert commentary</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.newsweek.com/leukemia-may-begin-developing-50-years-before-diagnosis-study-finds-12767560" target="_blank" rel="noopener noreferrer">Leukemia May Begin Developing 50 Years Before Diagnosis, Study Finds</a>
-                <div class="placement">Also quoted in: <a href="https://www.welt.de/wissenschaft/article6b094e5f09772de3718511d2/krebs-leukaemie-mutationen-entstehen-oft-schon-50-jahre-bevor-der-krebs-entdeckt-wird.html" target="_blank" rel="noopener noreferrer">Die Welt</a> (Germany).</div>
-                <div class="placement">German-language syndicated coverage: <a href="https://www.fr.de/wissen/leukaemie-blutkrebs-mutationen-bilden-sich-50-jahre-vor-diagnose-zr-94609161.html" target="_blank" rel="noopener noreferrer">Frankfurter Rundschau</a>, <a href="https://www.merkur.de/wissen/leukaemie-blutkrebs-mutationen-bilden-sich-50-jahre-vor-diagnose-zr-94609161.html" target="_blank" rel="noopener noreferrer">Münchner Merkur</a>, and <a href="https://www.buzzfeed.de/welt/leukaemie-blutkrebs-mutationen-bilden-sich-50-jahre-vor-diagnose-zr-94609161.html" target="_blank" rel="noopener noreferrer">BuzzFeed Germany</a>.</div>
-                <div class="placement">Also syndicated by: <a href="https://www.aol.com/articles/leukemia-may-begin-developing-50-163036000.html" target="_blank" rel="noopener noreferrer">AOL</a>.</div>
-              </li>
-              <li><a class="article-title" href="https://www.newsweek.com/cancer-researchers-find-genetic-risks-that-could-affect-entire-families-12677875" target="_blank" rel="noopener noreferrer">Cancer Researchers Find Genetic Risks That Could Affect Entire Families</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Clinical Leader <span class="badge">Interview</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.clinicalleader.com/doc/years-before-clinical-trials-the-decisions-that-shape-the-future-of-academic-cancer-discoveries-0001" target="_blank" rel="noopener noreferrer">Years Before Clinical Trials: The Decisions That Shape the Future of Academic Cancer Discoveries</a>
-                <div class="placement">Also published by <a href="https://www.drugdiscoveryonline.com/doc/years-before-clinical-trials-the-decisions-that-shape-the-future-of-academic-cancer-discoveries-0001" target="_blank" rel="noopener noreferrer">Drug Discovery Online</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Ynet News <span class="badge">Media coverage</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.ynetnews.com/health_science/article/syk3y115wgx" target="_blank" rel="noopener noreferrer">From Biomedical Discovery to Medicines: How Israel Can Turn Research Into Biotech Success</a>
-                <div class="placement">Spanish translation published by the <a href="https://www.consuladodeisrael.com/2026/08/31/del-descubrimiento-biomedico-a-los-medicamentos-como-israel-puede-transformar-la-investigacion-en-exito-biotecnologico/" target="_blank" rel="noopener noreferrer">Consulate General of Israel in Guayaquil</a>; also republished by <a href="https://herenciageneticayenfermedad.blogspot.com/2026/09/del-descubrimiento-biomedico-los.html?m=0" target="_blank" rel="noopener noreferrer">Herencia Genética y Enfermedad</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Middle East Health <span class="badge">Interview</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://middleeasthealth.com/from-research-partnerships-to-development-decisions-abu-dhabis-translational-opportunity/" target="_blank" rel="noopener noreferrer">From Research Partnerships to Development Decisions: Abu Dhabi’s Translational Opportunity</a>
-                <div class="placement">Also republished by <a href="https://thearabictimes.com/from-research-partnerships-to-development-decisions-abu-dhabis-translational-opportunity/" target="_blank" rel="noopener noreferrer">The Arabic Times</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">DDW Online <span class="badge">Interview</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.ddw-online.com/meet-the-researcher-professor-david-adler-44331-202610/" target="_blank" rel="noopener noreferrer">Meet the Researcher: Professor David Adler</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">The Sun <span class="badge">Expert commentary</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.thesun.co.uk/health/41016766/strong-immune-system-prevents-prostate-cancer/" target="_blank" rel="noopener noreferrer">A Strong Immune System Linked to 'a Lower Risk of Prostate Cancer' — 8 Ways You Can Boost It</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Vietnam.vn <span class="badge">Independent media coverage</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.vietnam.vn/en/cong-nghe-luong-tu-thach-thuc-loi-the-cua-israel" target="_blank" rel="noopener noreferrer">Quantum Technology Challenges Israel’s Advantage</a>
-                <div class="placement">Independent VietnamPlus / Vietnam News Agency reporting citing Professor Adler’s analysis of quantum computing and Israel’s biotechnology competitiveness.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Pamfleti (Albania) <span class="badge">Independent media coverage</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://pamfleti.net/english/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" target="_blank" rel="noopener noreferrer">From health to water, agriculture and technology, Israel sketches the map of 'expansion' in Albania</a>
-                <div class="placement">Independent Albanian media coverage examining Professor Adler’s proposals for expanded Israel–Albania cooperation, including a bilateral innovation fund, oncology and medical-technology collaboration, affordable cancer diagnostics, digital pathology, and broader cooperation in agriculture, water management and technology.</div>
-                <div class="placement">Also available in <a href="https://pamfleti.net/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" target="_blank" rel="noopener noreferrer">Albanian</a>, <a href="https://www.pamfleti.net/de/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" target="_blank" rel="noopener noreferrer">German</a> and <a href="https://pamfleti.net/ita/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" target="_blank" rel="noopener noreferrer">Italian</a>.</div>
-                <div class="placement">Additional Albanian coverage: <a href="https://kthjell.com/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-ekspansionit-ne-shqiperi/" target="_blank" rel="noopener noreferrer">Kthjell (Albania)</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Somaliland Post <span class="badge">Independent media coverage</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://somalilandpost.news/israel-recognition-somaliland-livestock-trade-saudi/" target="_blank" rel="noopener noreferrer">Israel’s recognition of Somaliland should expand opportunities, not put livestock trade at risk</a>
-                <div class="placement">Independent Somaliland media analysis engaging with Professor Adler’s JNS argument on Israel’s recognition of Somaliland, regional economic opportunities, and the need to protect Somaliland’s livestock trade relationship with Saudi Arabia.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Authority Magazine <span class="badge">Interview</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://medium.com/authority-magazine/david-adler-of-pathora-institute-of-pathology-tissue-medicine-on-the-5-things-everyone-needs-to-7825f84f4f47" target="_blank" rel="noopener noreferrer">David Adler Of PATHORA Institute Of Pathology &amp; Tissue Medicine On The 5 Things Everyone Needs To Know About Cancer</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">BioRegio STERN <span class="badge">Media coverage</span></div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.bioregio-stern.de/en/news/pathora-continues-to-grow-expanding-its-business-in-germany-and-internationally" target="_blank" rel="noopener noreferrer">PATHORA Continues to Grow: Expanding Its Business in Germany and Internationally</a>
-                <div class="placement">Also published in German: <a href="https://www.bioregio-stern.de/de/BranchenNews/pathora-auf-wachstumskurs-ausbau-des-deutschlandgeschaefts-und-internationale" target="_blank" rel="noopener noreferrer">PATHORA auf Wachstumskurs: Ausbau des Deutschlandgeschäfts und internationale Expansion</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Winn Publications <span class="badge">Interview</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://winnpublications.com/meet-professor-david-adler/" target="_blank" rel="noopener noreferrer">Meet Professor David Adler</a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-<section class="section" id="thought-leadership">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">02 · Core Expertise</span>
-            <h3>Oncology Drug Development &amp; Translational Medicine</h3>
-          </div>
-          <p class="section-intro">Specialist writing on oncology development strategy, evidence generation, translational research, R&amp;D decision-making and the path from discovery to clinical development.</p>
-        </div>
-
-        <div class="outlet-grid">
-          <article class="outlet">
-            <div class="outlet-name">EACR Magazine / The Cancer Researcher</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://magazine.eacr.org/opinion-are-we-modelling-the-patients-our-cancer-drugs-will-actually-treat/" target="_blank" rel="noopener noreferrer">Opinion: Are We Modelling the Patients Our Cancer Drugs Will Actually Treat?</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">The Medicine Maker</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://themedicinemaker.com/issues/2026/articles/november/what-must-be-true-for-a-drug-to-work/" target="_blank" rel="noopener noreferrer">What Must Be True for a Drug to Work?</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">RealClearScience</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.realclearscience.com/articles/2026/12/05/the_real_promise_of_developing_cancer_drugs_in_space_1224796.html" target="_blank" rel="noopener noreferrer">The Real Promise of Developing Cancer Drugs in Space</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Clinical Leader</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.clinicalleader.com/doc/why-oncology-programs-can-t-rely-on-an-inside-view-alone-0001" target="_blank" rel="noopener noreferrer">Why Oncology Programs Can't Rely On An Inside View Alone</a></li>
-              <li><a class="article-title" href="https://www.clinicalleader.com/doc/medical-affairs-the-missing-link-to-oncology-drug-adoption-0001" target="_blank" rel="noopener noreferrer">Medical Affairs: The Missing Link To Oncology Drug Adoption</a></li>
-              <li>
-                <a class="article-title" href="https://www.clinicalleader.com/doc/turning-pediatric-cancer-discoveries-into-medicines-requires-better-connections-0001" target="_blank" rel="noopener noreferrer">Turning Pediatric Cancer Discoveries Into Medicines Requires Better Connections</a>
-                <div class="placement">Also published or covered by <a href="https://www.drugdiscoveryonline.com/doc/turning-pediatric-cancer-discoveries-into-medicines-requires-better-connections-0001" target="_blank" rel="noopener noreferrer">Drug Discovery Online</a>, <a href="https://trial.medpath.com/news/rewiring-pediatric-oncology-why-better-connections-are-needed-to-turn-discoveries-into-medicines" target="_blank" rel="noopener noreferrer">MedPath</a> and <a href="https://www.opacc.org/single-post/turning-pediatric-cancer-discoveries-into-medicines-requires-better-connections" target="_blank" rel="noopener noreferrer">OPACC</a>.</div>
-              </li>
-              <li>
-                <a class="article-title" href="https://www.clinicalleader.com/doc/where-should-the-next-investment-in-pediatric-cancer-research-go-0001" target="_blank" rel="noopener noreferrer">Where Should the Next Investment in Pediatric Cancer Research Go?</a>
-                <div class="placement">Also published by <a href="https://www.drugdiscoveryonline.com/doc/where-should-the-next-investment-in-pediatric-cancer-research-go-0001" target="_blank" rel="noopener noreferrer">Drug Discovery Online</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Life Science Leader</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.lifescienceleader.com/doc/when-should-r-d-organize-around-the-therapy-not-just-the-drug-0001" target="_blank" rel="noopener noreferrer">When Should R&amp;D Organize Around The Therapy, Not Just The Drug?</a>
-                <div class="placement">Featured by <a href="https://news.pda.org/archive?campaignId=279&amp;isNewPortal=true&amp;utm_source=pda&amp;utm_medium=newsfeed&amp;utm_campaign=pda-archive-279" target="_blank" rel="noopener noreferrer">PDA</a>.</div>
-              </li>
-              <li>
-                <a class="article-title" href="https://www.lifescienceleader.com/doc/when-should-r-d-turn-back-0001" target="_blank" rel="noopener noreferrer">When Should R&amp;D Turn Back?</a>
-                <div class="placement">Featured by <a href="https://news.pda.org/archive?campaignId=281&amp;isNewPortal=true&amp;utm_source=pda&amp;utm_medium=newsfeed&amp;utm_campaign=pda-archive-281" target="_blank" rel="noopener noreferrer">PDA</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">pharmaphorum</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://pharmaphorum.com/oncology/building-phase-i-oncology-centre" target="_blank" rel="noopener noreferrer">Building a Phase I Oncology Centre</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Clinical Lab Products</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://clpmag.com/lab-management/new-pathology-institute-diagnostic-capacity-insights/" target="_blank" rel="noopener noreferrer">What a New Pathology Institute's First Months Revealed About Diagnostic Capacity</a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-<section class="section soft" id="policy">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">03 · Policy &amp; Systems</span>
-            <h3>Health, Pharmaceutical &amp; Science Policy</h3>
-          </div>
-          <p class="section-intro">Commentary connecting drug development, cancer research, supply resilience, biomedical investment and access to broader public-policy questions.</p>
-        </div>
-
-        <div class="outlet-grid">
-          <article class="outlet full">
-            <div class="outlet-name">STAT</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/" target="_blank" rel="noopener noreferrer">If the AI bubble bursts, it could create a serious problem for health care</a>
-                <div class="placement">Also featured by: <a href="https://kffhealthnews.org/morning-breakout/viewpoints-wellness-industry-is-cashing-in-on-menopause-could-maha-stop-the-measles-outbreak/" target="_blank" rel="noopener noreferrer">KFF Health News</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">LSE Impact of Social Sciences</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://blogs.lse.ac.uk/impactofsocialsciences/2026/10/06/academic-freedom-does-not-require-funder-neutrality/" target="_blank" rel="noopener noreferrer">Academic Freedom Does Not Require Funder Neutrality</a>                <div class="placement">Also featured by <a href="https://sciencegeist.ch/index.php/source/lse" target="_blank" rel="noopener noreferrer">ScienceGeist</a>, an editor-curated science-policy database and newsletter funded by the Swiss National Science Foundation (SNSF).</div>
-</li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">Washington Examiner</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4717580/us-china-cancer-drug-innovation-leadership/" target="_blank" rel="noopener noreferrer">America Didn't Decline in Cancer Research. China Just Caught Up</a></li>
-              <li><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4710153/critical-minerals-chemotherapy-drug-shortage-platinum-india/" target="_blank" rel="noopener noreferrer">A Chemo Shortage Is Headed for America. India Just Showed Us Why</a></li>
-              <li><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4714972/trump-drug-pricing-policy-china-blind-spots/" target="_blank" rel="noopener noreferrer">Trump's Beijing Blind Spots: The Two Glaring Holes in His War on High Drug Prices</a></li>
-              <li><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4712434/trump-nih-budget-cuts-future-medicines/" target="_blank" rel="noopener noreferrer">Trump Wants to Cut NIH. What Future Medicines Will Your Family Lose?</a></li>
-              <li><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4697504/generic-drug-tariffs-supply-chain-security-trump/" target="_blank" rel="noopener noreferrer">Right Goal, Wrong Strategy: Why Trump's 'Made in America' Plan Leaves Us Vulnerable</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">Ynet News</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.ynetnews.com/opinions-analysis/article/rjtjgd60ge" target="_blank" rel="noopener noreferrer">Could quantum computing threaten Israel’s biotechnology edge?</a></li>
-              <li><a class="article-title" href="https://www.ynetnews.com/health_science/article/rjddg6zcml" target="_blank" rel="noopener noreferrer">Would You Take a Drug Never Tested on Humans but Declared Safe by AI?</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">The Well News</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.thewellnews.com/health/what-can-the-fda-learn-from-a-regulator-being-built-for-todays-science/" target="_blank" rel="noopener noreferrer">What Can the FDA Learn From a Regulator Being Built for Today’s Science?</a></li>
-              <li><a class="article-title" href="https://www.thewellnews.com/opinions/fda-moves-to-broaden-cancer-trial-access-every-exclusion-should-have-to-earn-its-place/" target="_blank" rel="noopener noreferrer">FDA Moves to Broaden Cancer Trial Access. Every Exclusion Should Have to Earn Its Place</a></li>
-              <li><a class="article-title" href="https://www.thewellnews.com/health/as-fda-sets-ai-principles-for-drug-development-how-much-evidence-is-enough/" target="_blank" rel="noopener noreferrer">As FDA Sets AI Principles for Drug Development, How Much Evidence Is Enough?</a></li>
-              <li><a class="article-title" href="https://www.thewellnews.com/opinions/a-melanoma-drug-went-from-two-rejections-to-approval-the-fdas-reason-should-be-easier-to-find/" target="_blank" rel="noopener noreferrer">A Melanoma Drug Went From Two Rejections to Approval. The FDA's Reason Should Be Easier to Find.</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">DC Journal / InsideSources</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://dcjournal.com/nih-wants-to-repurpose-generic-drugs-but-who-will-pay/" target="_blank" rel="noopener noreferrer">NIH Wants to Repurpose Generic Drugs, but Who Will Pay?</a>
-                <div class="placement">Also featured by: <a href="https://reaganudall.org/news-and-events/coverage/nih-wants-repurpose-generic-drugs-who-will-pay" target="_blank" rel="noopener noreferrer">Reagan-Udall Foundation for the FDA</a>.</div>
-                <div class="placement">Also republished by <a href="https://www.antigojournal.com/opinion/david-adler-nih-wants-to-repurpose-generic-drugs-but-who-will-pay/article_7c49c2f7-37bf-4ed5-a713-29a09499971a.html" target="_blank" rel="noopener noreferrer">Antigo Journal</a>.</div>
-              </li>
-              <li><a class="article-title" href="https://dcjournal.com/trumps-america-first-drug-development-policy-has-three-different-meanings/" target="_blank" rel="noopener noreferrer">Trump's “America First” Drug-Development Policy Has Three Different Meanings</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">Makronom</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://makronom.de/deutschlands-ungehobener-wachstumsschatz-52472" target="_blank" rel="noopener noreferrer">Deutschlands ungehobener Wachstumsschatz</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Daily Montanan</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://dailymontanan.com/2026/09/18/montana-opened-a-market-for-experimental-medicines-now-it-should-watch-who-shows-up/" target="_blank" rel="noopener noreferrer">Montana Opened a Market for Experimental Medicines. Now It Should Watch Who Shows Up</a>
-                <div class="placement">Also distributed by <a href="https://www.newsfromthestates.com/article/montana-opened-market-experimental-medicines-now-it-should-watch-who-shows" target="_blank" rel="noopener noreferrer">News From The States</a>, republished by <a href="https://finance.yahoo.com/healthcare/articles/montana-opened-market-experimental-medicines-171222006.html" target="_blank" rel="noopener noreferrer">Yahoo Finance</a>, and covered by <a href="https://civl.com/news/story/david-adler-urges-montana-to-track-companies-in-experimental-medicine-market-04400581" target="_blank" rel="noopener noreferrer">CIVL</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">J-Wire</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.jwire.com.au/australias-new-prostate-cancer-guidelines-have-a-message-for-jewish-men/" target="_blank" rel="noopener noreferrer">Australia’s New Prostate Cancer Guidelines Have a Message for Jewish Men</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">The Jewish Independent</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://thejewishindependent.com.au/genetic-cancer-risk-family-communication/" target="_blank" rel="noopener noreferrer">We need to talk about cancer risk</a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-<section class="section" id="biotech">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">04 · Innovation &amp; Translation</span>
-            <h3>Biotechnology, Innovation &amp; Life-Science Ecosystems</h3>
-          </div>
-          <p class="section-intro">Writing on biotechnology ecosystems, research translation, biomedical innovation, capability building and regional life-science strategy.</p>
-        </div>
-
-        <div class="outlet-grid">
-          <article class="outlet full">
-            <div class="outlet-name">The Scientist</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.the-scientist.com/how-an-ai-crash-could-stall-quantum-drug-research-and-development-75362" target="_blank" rel="noopener noreferrer">How an AI Crash Could Stall Quantum Drug Research and Development</a></li>
-              <li><a class="article-title" href="https://www.the-scientist.com/what-happens-to-drug-patents-when-ai-biotech-companies-fail-75310" target="_blank" rel="noopener noreferrer">What Happens to Drug Patents When AI Biotech Companies Fail?</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">Globes</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://en.globes.co.il/en/article-a-startups-new-drug-is-rejected-what-should-happen-next-1001564356" target="_blank" rel="noopener noreferrer">Investors Reject A Startup’s New Drug. What’s Next?</a></li>
-              <li><a class="article-title" href="https://en.globes.co.il/en/article-germany-wants-to-make-medicines-in-space-its-israels-opportunity-1001566551" target="_blank" rel="noopener noreferrer">Germany Wants to Make Medicines in Space. It’s Israel’s Opportunity</a></li>
-              <li><a class="article-title" href="https://en.globes.co.il/en/article-teaming-with-palestinians-could-keep-israeli-clinical-trials-competitive-1001561661" target="_blank" rel="noopener noreferrer">Teaming with Palestinians Could Keep Israeli Clinical Trials Competitive</a></li>
-              <li><a class="article-title" href="https://en.globes.co.il/en/article-could-palestinian-pharma-companies-supply-israel-time-to-test-it-1001556892" target="_blank" rel="noopener noreferrer">Could Palestinian Pharma Companies Supply Israel? Time to Test It</a></li>
-              <li><a class="article-title" href="https://en.globes.co.il/en/article-israel-and-lebanon-must-not-miss-the-train-1001565956" target="_blank" rel="noopener noreferrer">Israel and Lebanon Must Not Miss the Train</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">The Jerusalem Post</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.jpost.com/opinion/article-916561" target="_blank" rel="noopener noreferrer">Israel's oil investment in Falklands puts Argentina ties to the test - opinion</a>
-                <div class="placement">Also republished by: <a href="https://jbiznews.com/israels-oil-investment-in-falklands-puts-argentina-ties-to-the-test-opinion/" target="_blank" rel="noopener noreferrer">JBizNews</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">Ynet News</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.ynetnews.com/opinions-analysis/article/bjx2uhz1qg" target="_blank" rel="noopener noreferrer">Kazakhstan’s pharmaceutical ambitions could shape Israel’s next chapter in the Abraham Accords</a>
-                <div class="placement">Also featured by <a href="https://qazinform.com/news/kazakhstan-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate-kazakhstans-pharmaceutical-ambitions-could-shape-israels-next-chapter-in-the-abraham-accords-3838a1" target="_blank" rel="noopener noreferrer">Qazinform — Kazakhstan’s National News Agency</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">The Jerusalem Strategic Tribune</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://jstribune.com/why-israels-cancer-drug-industry-should-examine-jordans-nuclear-reactor/" target="_blank" rel="noopener noreferrer">Why Israel’s Cancer Drug Industry Should Examine Jordan’s Nuclear Reactor</a></li>
-              <li><a class="article-title" href="https://jstribune.com/israels-35-billion-gas-deal-needs-an-american-safety-net/" target="_blank" rel="noopener noreferrer">Israel’s $35 Billion Gas Deal Needs an American Safety Net</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">The Algemeiner</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.algemeiner.com/2026/11/16/beyond-abraham-accords-israels-caribbean-healthcare-opening/" target="_blank" rel="noopener noreferrer">Beyond Abraham Accords: Israel’s Caribbean Healthcare Opening</a>
-                <div class="placement">Polish-language republication: <a href="https://dzismis.com/2026/12/01/izraelska-medycyna-na-karaibach/" target="_blank" rel="noopener noreferrer">Reunion ’69 (Dziś Miś) — Polish-Jewish Diaspora Platform</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Jewish Journal</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://jewishjournal.com/commentary/opinion/391584/israel-has-no-shortage-of-biomedical-startups-but-where-are-the-global-companies/" target="_blank" rel="noopener noreferrer">Israel Has No Shortage of Biomedical Startups, but Where Are the Global Companies?</a></li>
-              <li><a class="article-title" href="https://jewishjournal.com/commentary/opinion/392271/israels-clinical-trial-illusion-testing-drugs-is-not-the-same-as-capturing-economic-value/" target="_blank" rel="noopener noreferrer">Israel's Clinical Trial Illusion: Testing Drugs Is Not the Same as Capturing Economic Value</a></li>
-              <li><a class="article-title" href="https://jewishjournal.com/commentary/opinion/391773/israels-brain-drain-debate-is-asking-the-wrong-question/" target="_blank" rel="noopener noreferrer">Israel's Brain-Drain Debate Is Asking the Wrong Question</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">JNS</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.jns.org/opinion/david-adler/israel-morocco-and-the-risks-highlighted-by-a-500-million-hospital-plan" target="_blank" rel="noopener noreferrer">Israel, Morocco and the Risks Highlighted by a $500 Million Hospital Plan</a>
-                <div class="placement">Also published in Spanish: <a href="https://www.jns.org/es/opinion/david-adler/israel-marruecos-y-los-riesgos-que-pone-de-manifiesto-un-proyecto-hospitalario-de-500-millones-de-dolares" target="_blank" rel="noopener noreferrer">Israel, Marruecos y los riesgos que pone de manifiesto un proyecto hospitalario de 500 millones de dólares</a>.</div>
-              </li>
-              <li><a class="article-title" href="https://www.jns.org/opinion/david-adler/israeli-ai-companies-in-biopharma-r-d-are-not-leaving-israel" target="_blank" rel="noopener noreferrer">Israeli AI Companies in Biopharma R&amp;D Are Not Leaving Israel</a></li>
-              <li><a class="article-title" href="https://www.jns.org/opinion/david-adler/an-overlooked-opportunity-for-israel-and-saudi-arabia" target="_blank" rel="noopener noreferrer">An Overlooked Opportunity for Israel and Saudi Arabia</a></li>
-              <li><a class="article-title" href="https://www.jns.org/opinion/david-adler/the-next-abraham-accords-should-formalize-what-has-already-been-built" target="_blank" rel="noopener noreferrer">The Next Abraham Accords Should Formalize What Has Already Been Built</a></li>
-              <li><a class="article-title" href="https://www.jns.org/opinion/david-adler/the-next-medical-breakthrough-australia-loses-may-be-one-it-never-discovers" target="_blank" rel="noopener noreferrer">The Next Medical Breakthrough Australia Loses May Be One It Never Discovers</a></li>
-              <li>
-                <a class="article-title" href="https://www.jns.org/opinion/david-adler/dont-put-somalilands-saudi-livestock-trade-at-risk" target="_blank" rel="noopener noreferrer">Don’t Put Somaliland’s Saudi Livestock Trade at Risk</a>
-              </li>
-              <li><a class="article-title" href="https://www.jns.org/opinion/david-adler/medicine-instead-of-missiles" target="_blank" rel="noopener noreferrer">Medicine Instead of Missiles</a></li>
-              <li><a class="article-title" href="https://www.jns.org/opinion/david-adler/iran-brought-israel-and-albania-closer" target="_blank" rel="noopener noreferrer">Iran Brought Israel and Albania Closer</a></li>
-              <li>
-                <a class="article-title" href="https://www.jns.org/opinion/david-adler/bolivia-has-restored-ties-with-israel-but-its-past-has-not-disappeared" target="_blank" rel="noopener noreferrer">Bolivia Has Restored Ties With Israel, but Its Past Has Not Disappeared</a>
-                <div class="placement">Also published in Spanish: <a href="https://www.jns.org/es/opinion/david-adler/bolivia-ha-restablecido-las-relaciones-con-israel-pero-su-pasado-no-ha-desaparecido" target="_blank" rel="noopener noreferrer">Bolivia ha restablecido las relaciones con Israel, pero su pasado no ha desaparecido</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Middle East Health</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://middleeasthealth.com/from-discovery-to-medicine-abu-dhabis-advantage-could-be-timing/" target="_blank" rel="noopener noreferrer">From Discovery to Medicine: Abu Dhabi's Advantage Could Be Timing</a>
-                <div class="placement">Also republished by <a href="https://thearabictimes.com/from-discovery-to-medicine-abu-dhabis-advantage-could-be-timing/" target="_blank" rel="noopener noreferrer">The Arabic Times</a>.</div>
-                <div class="placement">Secondary coverage: <a href="https://whereisalvar.com/abu-dhabi-life-sciences-research.html" target="_blank" rel="noopener noreferrer">Where Is Alvar — Abu Dhabi Life Sciences Research</a>.</div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">Health Services Daily</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.healthservicesdaily.com.au/turning-australias-cancer-research-into-medicines-and-global-companies/54693" target="_blank" rel="noopener noreferrer">Turning Australia’s Cancer Research Into Medicines and Global Companies</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">The Australian Jewish News</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.australianjewishnews.com/australia-israel-medical-ties-need-follow-through/" target="_blank" rel="noopener noreferrer">Australia–Israel medical ties need follow-through</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">J-Wire</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.jwire.com.au/new-zealand-wants-more-innovation-why-is-its-agreement-with-israel-still-on-hold/" target="_blank" rel="noopener noreferrer">New Zealand Wants More Innovation. Why Is Its Agreement With Israel Still on Hold?</a></li>
-              <li><a class="article-title" href="https://www.jwire.com.au/could-israels-next-ceasefire-be-with-al-jazeera/" target="_blank" rel="noopener noreferrer">Could Israel’s Next Ceasefire Be With Al Jazeera?</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">The Jewish Independent</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://thejewishindependent.com.au/palestinian-israeli-cancer-trial-referral/" target="_blank" rel="noopener noreferrer">My Vision for Palestinian Cancer Patients</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet">
-            <div class="outlet-name">NuclioNews</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://nuclionews.com/article/the-cancer-medicine-potential-hidden-in-israel-and-moroccos-fertilizer-waste" target="_blank" rel="noopener noreferrer">The Cancer Medicine Potential Hidden in Israel and Morocco’s Fertilizer Waste</a></li>
-            </ul>
-          </article>
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">01 · External Recognition</span>
+<h3>External Recognition &amp; Media Coverage</h3>
 </div>
-      </div>
-    </section>
+<p class="section-intro">Independent interviews, expert commentary, journal recognition and media coverage reflecting external interest in Professor Adler’s work and expertise.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="International Journal of Oncology" data-section="media" data-type="Journal cover feature" id="work-001"><h4 class="work-title"><a class="article-title" href="https://www.spandidos-publications.com/COVER_LEGENDS/ijo_69_5_cover_legend.pdf" rel="noopener noreferrer" target="_blank">Professor David Adler — Cover Feature &amp; Profile</a></h4><div class="work-meta"><span class="work-outlet">International Journal of Oncology</span><span class="badge">Journal cover feature</span></div><div class="work-notes"><div class="placement">Featured on the cover of Volume 69, Issue 5 (November 2026), accompanied by a two-page cover profile highlighting his career in oncology drug development, translational medicine, academic work and the advancement of scientific discoveries toward clinical development. <a href="https://www.spandidos-publications.com/ijo/69/5" rel="noopener noreferrer" target="_blank">View the November 2026 issue</a>.</div></div></article><article class="work-entry" data-outlet="Applied Clinical Trials" data-section="media" data-type="Interview" id="work-002"><h4 class="work-title"><a class="article-title" href="https://www.appliedclinicaltrialsonline.com/view/how-oncology-teams-decide-continue-change-course-stop-program-professor-david-adler-pathora" rel="noopener noreferrer" target="_blank">How Oncology Teams Decide to Continue, Change Course, or Stop a Program: Professor David Adler, PATHORA</a></h4><div class="work-meta"><span class="work-outlet">Applied Clinical Trials</span><span class="badge">Interview</span></div></article><article class="work-entry" data-outlet="The Scientist" data-section="media" data-type="Media coverage" id="work-003"><h4 class="work-title"><a class="article-title" href="https://www.the-scientist.com/a-new-course-bridges-the-gap-between-discovery-and-drug-development-75003" rel="noopener noreferrer" target="_blank">A New Initiative Bridges the Gap Between Discovery and Drug Development</a></h4><div class="work-meta"><span class="work-outlet">The Scientist</span><span class="badge">Media coverage</span></div></article><article class="work-entry" data-outlet="Newsweek" data-section="media" data-type="Expert commentary" id="work-004"><h4 class="work-title"><a class="article-title" href="https://www.newsweek.com/leukemia-may-begin-developing-50-years-before-diagnosis-study-finds-12767560" rel="noopener noreferrer" target="_blank">Leukemia May Begin Developing 50 Years Before Diagnosis, Study Finds</a></h4><div class="work-meta"><span class="work-outlet">Newsweek</span><span class="badge">Expert commentary</span></div><div class="work-notes"><div class="placement">Also quoted in: <a href="https://www.welt.de/wissenschaft/article6b094e5f09772de3718511d2/krebs-leukaemie-mutationen-entstehen-oft-schon-50-jahre-bevor-der-krebs-entdeckt-wird.html" rel="noopener noreferrer" target="_blank">Die Welt</a> (Germany).</div><div class="placement">German-language syndicated coverage: <a href="https://www.fr.de/wissen/leukaemie-blutkrebs-mutationen-bilden-sich-50-jahre-vor-diagnose-zr-94609161.html" rel="noopener noreferrer" target="_blank">Frankfurter Rundschau</a>, <a href="https://www.merkur.de/wissen/leukaemie-blutkrebs-mutationen-bilden-sich-50-jahre-vor-diagnose-zr-94609161.html" rel="noopener noreferrer" target="_blank">Münchner Merkur</a>, and <a href="https://www.buzzfeed.de/welt/leukaemie-blutkrebs-mutationen-bilden-sich-50-jahre-vor-diagnose-zr-94609161.html" rel="noopener noreferrer" target="_blank">BuzzFeed Germany</a>.</div><div class="placement">Also syndicated by: <a href="https://www.aol.com/articles/leukemia-may-begin-developing-50-163036000.html" rel="noopener noreferrer" target="_blank">AOL</a>.</div></div></article><article class="work-entry" data-outlet="Newsweek" data-section="media" data-type="Expert commentary" id="work-005"><h4 class="work-title"><a class="article-title" href="https://www.newsweek.com/cancer-researchers-find-genetic-risks-that-could-affect-entire-families-12677875" rel="noopener noreferrer" target="_blank">Cancer Researchers Find Genetic Risks That Could Affect Entire Families</a></h4><div class="work-meta"><span class="work-outlet">Newsweek</span><span class="badge">Expert commentary</span></div></article><article class="work-entry" data-outlet="Clinical Leader" data-section="media" data-type="Interview" id="work-006"><h4 class="work-title"><a class="article-title" href="https://www.clinicalleader.com/doc/years-before-clinical-trials-the-decisions-that-shape-the-future-of-academic-cancer-discoveries-0001" rel="noopener noreferrer" target="_blank">Years Before Clinical Trials: The Decisions That Shape the Future of Academic Cancer Discoveries</a></h4><div class="work-meta"><span class="work-outlet">Clinical Leader</span><span class="badge">Interview</span></div><div class="work-notes"><div class="placement">Also published by <a href="https://www.drugdiscoveryonline.com/doc/years-before-clinical-trials-the-decisions-that-shape-the-future-of-academic-cancer-discoveries-0001" rel="noopener noreferrer" target="_blank">Drug Discovery Online</a>.</div></div></article><article class="work-entry" data-outlet="Ynet News" data-section="media" data-type="Media coverage" id="work-007"><h4 class="work-title"><a class="article-title" href="https://www.ynetnews.com/health_science/article/syk3y115wgx" rel="noopener noreferrer" target="_blank">From Biomedical Discovery to Medicines: How Israel Can Turn Research Into Biotech Success</a></h4><div class="work-meta"><span class="work-outlet">Ynet News</span><span class="badge">Media coverage</span></div><div class="work-notes"><div class="placement">Spanish translation published by the <a href="https://www.consuladodeisrael.com/2026/08/31/del-descubrimiento-biomedico-a-los-medicamentos-como-israel-puede-transformar-la-investigacion-en-exito-biotecnologico/" rel="noopener noreferrer" target="_blank">Consulate General of Israel in Guayaquil</a>; also republished by <a href="https://herenciageneticayenfermedad.blogspot.com/2026/09/del-descubrimiento-biomedico-los.html?m=0" rel="noopener noreferrer" target="_blank">Herencia Genética y Enfermedad</a>.</div></div></article><article class="work-entry" data-outlet="Middle East Health" data-section="media" data-type="Interview" id="work-008"><h4 class="work-title"><a class="article-title" href="https://middleeasthealth.com/from-research-partnerships-to-development-decisions-abu-dhabis-translational-opportunity/" rel="noopener noreferrer" target="_blank">From Research Partnerships to Development Decisions: Abu Dhabi’s Translational Opportunity</a></h4><div class="work-meta"><span class="work-outlet">Middle East Health</span><span class="badge">Interview</span></div><div class="work-notes"><div class="placement">Also republished by <a href="https://thearabictimes.com/from-research-partnerships-to-development-decisions-abu-dhabis-translational-opportunity/" rel="noopener noreferrer" target="_blank">The Arabic Times</a>.</div></div></article><article class="work-entry" data-outlet="DDW Online" data-section="media" data-type="Interview" id="work-009"><h4 class="work-title"><a class="article-title" href="https://www.ddw-online.com/meet-the-researcher-professor-david-adler-44331-202610/" rel="noopener noreferrer" target="_blank">Meet the Researcher: Professor David Adler</a></h4><div class="work-meta"><span class="work-outlet">DDW Online</span><span class="badge">Interview</span></div></article><article class="work-entry" data-outlet="The Sun" data-section="media" data-type="Expert commentary" id="work-010"><h4 class="work-title"><a class="article-title" href="https://www.thesun.co.uk/health/41016766/strong-immune-system-prevents-prostate-cancer/" rel="noopener noreferrer" target="_blank">A Strong Immune System Linked to 'a Lower Risk of Prostate Cancer' — 8 Ways You Can Boost It</a></h4><div class="work-meta"><span class="work-outlet">The Sun</span><span class="badge">Expert commentary</span></div></article><article class="work-entry" data-outlet="Vietnam.vn" data-section="media" data-type="Independent media coverage" id="work-011"><h4 class="work-title"><a class="article-title" href="https://www.vietnam.vn/en/cong-nghe-luong-tu-thach-thuc-loi-the-cua-israel" rel="noopener noreferrer" target="_blank">Quantum Technology Challenges Israel’s Advantage</a></h4><div class="work-meta"><span class="work-outlet">Vietnam.vn</span><span class="badge">Independent media coverage</span></div><div class="work-notes"><div class="placement">Independent VietnamPlus / Vietnam News Agency reporting citing Professor Adler’s analysis of quantum computing and Israel’s biotechnology competitiveness.</div></div></article><article class="work-entry" data-outlet="Pamfleti (Albania)" data-section="media" data-type="Independent media coverage" id="work-012"><h4 class="work-title"><a class="article-title" href="https://pamfleti.net/english/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" rel="noopener noreferrer" target="_blank">From health to water, agriculture and technology, Israel sketches the map of 'expansion' in Albania</a></h4><div class="work-meta"><span class="work-outlet">Pamfleti (Albania)</span><span class="badge">Independent media coverage</span></div><div class="work-notes"><div class="placement">Independent Albanian media coverage examining Professor Adler’s proposals for expanded Israel–Albania cooperation, including a bilateral innovation fund, oncology and medical-technology collaboration, affordable cancer diagnostics, digital pathology, and broader cooperation in agriculture, water management and technology.</div><div class="placement">Also available in <a href="https://pamfleti.net/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" rel="noopener noreferrer" target="_blank">Albanian</a>, <a href="https://www.pamfleti.net/de/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" rel="noopener noreferrer" target="_blank">German</a> and <a href="https://pamfleti.net/ita/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-i365090" rel="noopener noreferrer" target="_blank">Italian</a>.</div><div class="placement">Additional Albanian coverage: <a href="https://kthjell.com/politike/nga-shendetesia-te-uji-bujqesia-dhe-teknologjia-izraeli-skicon-harten-e-ekspansionit-ne-shqiperi/" rel="noopener noreferrer" target="_blank">Kthjell (Albania)</a>.</div></div></article><article class="work-entry" data-outlet="Somaliland Post" data-section="media" data-type="Independent media coverage" id="work-013"><h4 class="work-title"><a class="article-title" href="https://somalilandpost.news/israel-recognition-somaliland-livestock-trade-saudi/" rel="noopener noreferrer" target="_blank">Israel’s recognition of Somaliland should expand opportunities, not put livestock trade at risk</a></h4><div class="work-meta"><span class="work-outlet">Somaliland Post</span><span class="badge">Independent media coverage</span></div><div class="work-notes"><div class="placement">Independent Somaliland media analysis engaging with Professor Adler’s JNS argument on Israel’s recognition of Somaliland, regional economic opportunities, and the need to protect Somaliland’s livestock trade relationship with Saudi Arabia.</div></div></article><article class="work-entry" data-outlet="Authority Magazine" data-section="media" data-type="Interview" id="work-014"><h4 class="work-title"><a class="article-title" href="https://medium.com/authority-magazine/david-adler-of-pathora-institute-of-pathology-tissue-medicine-on-the-5-things-everyone-needs-to-7825f84f4f47" rel="noopener noreferrer" target="_blank">David Adler Of PATHORA Institute Of Pathology &amp; Tissue Medicine On The 5 Things Everyone Needs To Know About Cancer</a></h4><div class="work-meta"><span class="work-outlet">Authority Magazine</span><span class="badge">Interview</span></div></article><article class="work-entry" data-outlet="BioRegio STERN" data-section="media" data-type="Media coverage" id="work-015"><h4 class="work-title"><a class="article-title" href="https://www.bioregio-stern.de/en/news/pathora-continues-to-grow-expanding-its-business-in-germany-and-internationally" rel="noopener noreferrer" target="_blank">PATHORA Continues to Grow: Expanding Its Business in Germany and Internationally</a></h4><div class="work-meta"><span class="work-outlet">BioRegio STERN</span><span class="badge">Media coverage</span></div><div class="work-notes"><div class="placement">Also published in German: <a href="https://www.bioregio-stern.de/de/BranchenNews/pathora-auf-wachstumskurs-ausbau-des-deutschlandgeschaefts-und-internationale" rel="noopener noreferrer" target="_blank">PATHORA auf Wachstumskurs: Ausbau des Deutschlandgeschäfts und internationale Expansion</a>.</div></div></article><article class="work-entry" data-outlet="Winn Publications" data-section="media" data-type="Interview" id="work-016"><h4 class="work-title"><a class="article-title" href="https://winnpublications.com/meet-professor-david-adler/" rel="noopener noreferrer" target="_blank">Meet Professor David Adler</a></h4><div class="work-meta"><span class="work-outlet">Winn Publications</span><span class="badge">Interview</span></div></article></div>
+</div>
+</section><section class="section" id="thought-leadership">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">02 · Core Expertise</span>
+<h3>Oncology Drug Development &amp; Translational Medicine</h3>
+</div>
+<p class="section-intro">Specialist writing on oncology development strategy, evidence generation, translational research, R&amp;D decision-making and the path from discovery to clinical development.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="EACR Magazine / The Cancer Researcher" data-section="thought-leadership" data-type="Authored article" id="work-017"><h4 class="work-title"><a class="article-title" href="https://magazine.eacr.org/opinion-are-we-modelling-the-patients-our-cancer-drugs-will-actually-treat/" rel="noopener noreferrer" target="_blank">Opinion: Are We Modelling the Patients Our Cancer Drugs Will Actually Treat?</a></h4><div class="work-meta"><span class="work-outlet">EACR Magazine / The Cancer Researcher</span></div></article><article class="work-entry" data-outlet="The Medicine Maker" data-section="thought-leadership" data-type="Authored article" id="work-018"><h4 class="work-title"><a class="article-title" href="https://themedicinemaker.com/issues/2026/articles/november/what-must-be-true-for-a-drug-to-work/" rel="noopener noreferrer" target="_blank">What Must Be True for a Drug to Work?</a></h4><div class="work-meta"><span class="work-outlet">The Medicine Maker</span></div></article><article class="work-entry" data-outlet="RealClearScience" data-section="thought-leadership" data-type="Authored article" id="work-019"><h4 class="work-title"><a class="article-title" href="https://www.realclearscience.com/articles/2026/12/05/the_real_promise_of_developing_cancer_drugs_in_space_1224796.html" rel="noopener noreferrer" target="_blank">The Real Promise of Developing Cancer Drugs in Space</a></h4><div class="work-meta"><span class="work-outlet">RealClearScience</span></div></article><article class="work-entry" data-outlet="Clinical Leader" data-section="thought-leadership" data-type="Authored article" id="work-020"><h4 class="work-title"><a class="article-title" href="https://www.clinicalleader.com/doc/why-oncology-programs-can-t-rely-on-an-inside-view-alone-0001" rel="noopener noreferrer" target="_blank">Why Oncology Programs Can't Rely On An Inside View Alone</a></h4><div class="work-meta"><span class="work-outlet">Clinical Leader</span></div></article><article class="work-entry" data-outlet="Clinical Leader" data-section="thought-leadership" data-type="Authored article" id="work-021"><h4 class="work-title"><a class="article-title" href="https://www.clinicalleader.com/doc/medical-affairs-the-missing-link-to-oncology-drug-adoption-0001" rel="noopener noreferrer" target="_blank">Medical Affairs: The Missing Link To Oncology Drug Adoption</a></h4><div class="work-meta"><span class="work-outlet">Clinical Leader</span></div></article><article class="work-entry" data-outlet="Clinical Leader" data-section="thought-leadership" data-type="Authored article" id="work-022"><h4 class="work-title"><a class="article-title" href="https://www.clinicalleader.com/doc/turning-pediatric-cancer-discoveries-into-medicines-requires-better-connections-0001" rel="noopener noreferrer" target="_blank">Turning Pediatric Cancer Discoveries Into Medicines Requires Better Connections</a></h4><div class="work-meta"><span class="work-outlet">Clinical Leader</span></div><div class="work-notes"><div class="placement">Also published or covered by <a href="https://www.drugdiscoveryonline.com/doc/turning-pediatric-cancer-discoveries-into-medicines-requires-better-connections-0001" rel="noopener noreferrer" target="_blank">Drug Discovery Online</a>, <a href="https://trial.medpath.com/news/rewiring-pediatric-oncology-why-better-connections-are-needed-to-turn-discoveries-into-medicines" rel="noopener noreferrer" target="_blank">MedPath</a> and <a href="https://www.opacc.org/single-post/turning-pediatric-cancer-discoveries-into-medicines-requires-better-connections" rel="noopener noreferrer" target="_blank">OPACC</a>.</div></div></article><article class="work-entry" data-outlet="Clinical Leader" data-section="thought-leadership" data-type="Authored article" id="work-023"><h4 class="work-title"><a class="article-title" href="https://www.clinicalleader.com/doc/where-should-the-next-investment-in-pediatric-cancer-research-go-0001" rel="noopener noreferrer" target="_blank">Where Should the Next Investment in Pediatric Cancer Research Go?</a></h4><div class="work-meta"><span class="work-outlet">Clinical Leader</span></div><div class="work-notes"><div class="placement">Also published by <a href="https://www.drugdiscoveryonline.com/doc/where-should-the-next-investment-in-pediatric-cancer-research-go-0001" rel="noopener noreferrer" target="_blank">Drug Discovery Online</a>.</div></div></article><article class="work-entry" data-outlet="Life Science Leader" data-section="thought-leadership" data-type="Authored article" id="work-024"><h4 class="work-title"><a class="article-title" href="https://www.lifescienceleader.com/doc/when-should-r-d-organize-around-the-therapy-not-just-the-drug-0001" rel="noopener noreferrer" target="_blank">When Should R&amp;D Organize Around The Therapy, Not Just The Drug?</a></h4><div class="work-meta"><span class="work-outlet">Life Science Leader</span></div><div class="work-notes"><div class="placement">Featured by <a href="https://news.pda.org/archive?campaignId=279&amp;isNewPortal=true&amp;utm_source=pda&amp;utm_medium=newsfeed&amp;utm_campaign=pda-archive-279" rel="noopener noreferrer" target="_blank">PDA</a>.</div></div></article><article class="work-entry" data-outlet="Life Science Leader" data-section="thought-leadership" data-type="Authored article" id="work-025"><h4 class="work-title"><a class="article-title" href="https://www.lifescienceleader.com/doc/when-should-r-d-turn-back-0001" rel="noopener noreferrer" target="_blank">When Should R&amp;D Turn Back?</a></h4><div class="work-meta"><span class="work-outlet">Life Science Leader</span></div><div class="work-notes"><div class="placement">Featured by <a href="https://news.pda.org/archive?campaignId=281&amp;isNewPortal=true&amp;utm_source=pda&amp;utm_medium=newsfeed&amp;utm_campaign=pda-archive-281" rel="noopener noreferrer" target="_blank">PDA</a>.</div></div></article><article class="work-entry" data-outlet="pharmaphorum" data-section="thought-leadership" data-type="Authored article" id="work-026"><h4 class="work-title"><a class="article-title" href="https://pharmaphorum.com/oncology/building-phase-i-oncology-centre" rel="noopener noreferrer" target="_blank">Building a Phase I Oncology Centre</a></h4><div class="work-meta"><span class="work-outlet">pharmaphorum</span></div></article><article class="work-entry" data-outlet="Clinical Lab Products" data-section="thought-leadership" data-type="Authored article" id="work-027"><h4 class="work-title"><a class="article-title" href="https://clpmag.com/lab-management/new-pathology-institute-diagnostic-capacity-insights/" rel="noopener noreferrer" target="_blank">What a New Pathology Institute's First Months Revealed About Diagnostic Capacity</a></h4><div class="work-meta"><span class="work-outlet">Clinical Lab Products</span></div></article></div>
+</div>
+</section><section class="section soft" id="policy">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">03 · Policy &amp; Systems</span>
+<h3>Health, Pharmaceutical &amp; Research Policy</h3>
+</div>
+<p class="section-intro">Commentary connecting drug development, cancer research, supply resilience, biomedical investment and access to broader public-policy questions.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="STAT" data-section="policy" data-type="Authored article" id="work-028"><h4 class="work-title"><a class="article-title" href="https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/" rel="noopener noreferrer" target="_blank">If the AI bubble bursts, it could create a serious problem for health care</a></h4><div class="work-meta"><span class="work-outlet">STAT</span></div><div class="work-notes"><div class="placement">Also featured by: <a href="https://kffhealthnews.org/morning-breakout/viewpoints-wellness-industry-is-cashing-in-on-menopause-could-maha-stop-the-measles-outbreak/" rel="noopener noreferrer" target="_blank">KFF Health News</a>.</div></div></article><article class="work-entry" data-outlet="LSE Impact of Social Sciences" data-section="policy" data-type="Authored article" id="work-029"><h4 class="work-title"><a class="article-title" href="https://blogs.lse.ac.uk/impactofsocialsciences/2026/10/06/academic-freedom-does-not-require-funder-neutrality/" rel="noopener noreferrer" target="_blank">Academic Freedom Does Not Require Funder Neutrality</a></h4><div class="work-meta"><span class="work-outlet">LSE Impact of Social Sciences</span></div><div class="work-notes"><div class="placement">Also featured by <a href="https://sciencegeist.ch/index.php/source/lse" rel="noopener noreferrer" target="_blank">ScienceGeist</a>, an editor-curated science-policy database and newsletter funded by the Swiss National Science Foundation (SNSF).</div></div></article><article class="work-entry" data-outlet="Washington Examiner" data-section="policy" data-type="Authored article" id="work-030"><h4 class="work-title"><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4717580/us-china-cancer-drug-innovation-leadership/" rel="noopener noreferrer" target="_blank">America Didn't Decline in Cancer Research. China Just Caught Up</a></h4><div class="work-meta"><span class="work-outlet">Washington Examiner</span></div></article><article class="work-entry" data-outlet="Washington Examiner" data-section="policy" data-type="Authored article" id="work-031"><h4 class="work-title"><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4710153/critical-minerals-chemotherapy-drug-shortage-platinum-india/" rel="noopener noreferrer" target="_blank">A Chemo Shortage Is Headed for America. India Just Showed Us Why</a></h4><div class="work-meta"><span class="work-outlet">Washington Examiner</span></div></article><article class="work-entry" data-outlet="Washington Examiner" data-section="policy" data-type="Authored article" id="work-032"><h4 class="work-title"><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4714972/trump-drug-pricing-policy-china-blind-spots/" rel="noopener noreferrer" target="_blank">Trump's Beijing Blind Spots: The Two Glaring Holes in His War on High Drug Prices</a></h4><div class="work-meta"><span class="work-outlet">Washington Examiner</span></div></article><article class="work-entry" data-outlet="Washington Examiner" data-section="policy" data-type="Authored article" id="work-033"><h4 class="work-title"><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4712434/trump-nih-budget-cuts-future-medicines/" rel="noopener noreferrer" target="_blank">Trump Wants to Cut NIH. What Future Medicines Will Your Family Lose?</a></h4><div class="work-meta"><span class="work-outlet">Washington Examiner</span></div></article><article class="work-entry" data-outlet="Washington Examiner" data-section="policy" data-type="Authored article" id="work-034"><h4 class="work-title"><a class="article-title" href="https://www.washingtonexaminer.com/op-eds/4697504/generic-drug-tariffs-supply-chain-security-trump/" rel="noopener noreferrer" target="_blank">Right Goal, Wrong Strategy: Why Trump's 'Made in America' Plan Leaves Us Vulnerable</a></h4><div class="work-meta"><span class="work-outlet">Washington Examiner</span></div></article><article class="work-entry" data-outlet="Ynet News" data-section="policy" data-type="Authored article" id="work-036"><h4 class="work-title"><a class="article-title" href="https://www.ynetnews.com/health_science/article/rjddg6zcml" rel="noopener noreferrer" target="_blank">Would You Take a Drug Never Tested on Humans but Declared Safe by AI?</a></h4><div class="work-meta"><span class="work-outlet">Ynet News</span></div></article><article class="work-entry" data-outlet="The Well News" data-section="policy" data-type="Authored article" id="work-037"><h4 class="work-title"><a class="article-title" href="https://www.thewellnews.com/health/what-can-the-fda-learn-from-a-regulator-being-built-for-todays-science/" rel="noopener noreferrer" target="_blank">What Can the FDA Learn From a Regulator Being Built for Today’s Science?</a></h4><div class="work-meta"><span class="work-outlet">The Well News</span></div></article><article class="work-entry" data-outlet="The Well News" data-section="policy" data-type="Authored article" id="work-038"><h4 class="work-title"><a class="article-title" href="https://www.thewellnews.com/opinions/fda-moves-to-broaden-cancer-trial-access-every-exclusion-should-have-to-earn-its-place/" rel="noopener noreferrer" target="_blank">FDA Moves to Broaden Cancer Trial Access. Every Exclusion Should Have to Earn Its Place</a></h4><div class="work-meta"><span class="work-outlet">The Well News</span></div></article><article class="work-entry" data-outlet="The Well News" data-section="policy" data-type="Authored article" id="work-039"><h4 class="work-title"><a class="article-title" href="https://www.thewellnews.com/health/as-fda-sets-ai-principles-for-drug-development-how-much-evidence-is-enough/" rel="noopener noreferrer" target="_blank">As FDA Sets AI Principles for Drug Development, How Much Evidence Is Enough?</a></h4><div class="work-meta"><span class="work-outlet">The Well News</span></div></article><article class="work-entry" data-outlet="The Well News" data-section="policy" data-type="Authored article" id="work-040"><h4 class="work-title"><a class="article-title" href="https://www.thewellnews.com/opinions/a-melanoma-drug-went-from-two-rejections-to-approval-the-fdas-reason-should-be-easier-to-find/" rel="noopener noreferrer" target="_blank">A Melanoma Drug Went From Two Rejections to Approval. The FDA's Reason Should Be Easier to Find.</a></h4><div class="work-meta"><span class="work-outlet">The Well News</span></div></article><article class="work-entry" data-outlet="DC Journal / InsideSources" data-section="policy" data-type="Authored article" id="work-041"><h4 class="work-title"><a class="article-title" href="https://dcjournal.com/nih-wants-to-repurpose-generic-drugs-but-who-will-pay/" rel="noopener noreferrer" target="_blank">NIH Wants to Repurpose Generic Drugs, but Who Will Pay?</a></h4><div class="work-meta"><span class="work-outlet">DC Journal / InsideSources</span></div><div class="work-notes"><div class="placement">Also featured by: <a href="https://reaganudall.org/news-and-events/coverage/nih-wants-repurpose-generic-drugs-who-will-pay" rel="noopener noreferrer" target="_blank">Reagan-Udall Foundation for the FDA</a>.</div><div class="placement">Also republished by <a href="https://www.antigojournal.com/opinion/david-adler-nih-wants-to-repurpose-generic-drugs-but-who-will-pay/article_7c49c2f7-37bf-4ed5-a713-29a09499971a.html" rel="noopener noreferrer" target="_blank">Antigo Journal</a>.</div></div></article><article class="work-entry" data-outlet="DC Journal / InsideSources" data-section="policy" data-type="Authored article" id="work-042"><h4 class="work-title"><a class="article-title" href="https://dcjournal.com/trumps-america-first-drug-development-policy-has-three-different-meanings/" rel="noopener noreferrer" target="_blank">Trump's “America First” Drug-Development Policy Has Three Different Meanings</a></h4><div class="work-meta"><span class="work-outlet">DC Journal / InsideSources</span></div></article><article class="work-entry" data-outlet="Makronom" data-section="policy" data-type="Authored article" id="work-043"><h4 class="work-title"><a class="article-title" href="https://makronom.de/deutschlands-ungehobener-wachstumsschatz-52472" rel="noopener noreferrer" target="_blank">Deutschlands ungehobener Wachstumsschatz</a></h4><div class="work-meta"><span class="work-outlet">Makronom</span></div></article><article class="work-entry" data-outlet="Daily Montanan" data-section="policy" data-type="Authored article" id="work-044"><h4 class="work-title"><a class="article-title" href="https://dailymontanan.com/2026/09/18/montana-opened-a-market-for-experimental-medicines-now-it-should-watch-who-shows-up/" rel="noopener noreferrer" target="_blank">Montana Opened a Market for Experimental Medicines. Now It Should Watch Who Shows Up</a></h4><div class="work-meta"><span class="work-outlet">Daily Montanan</span></div><div class="work-notes"><div class="placement">Also distributed by <a href="https://www.newsfromthestates.com/article/montana-opened-market-experimental-medicines-now-it-should-watch-who-shows" rel="noopener noreferrer" target="_blank">News From The States</a>, republished by <a href="https://finance.yahoo.com/healthcare/articles/montana-opened-market-experimental-medicines-171222006.html" rel="noopener noreferrer" target="_blank">Yahoo Finance</a>, and covered by <a href="https://civl.com/news/story/david-adler-urges-montana-to-track-companies-in-experimental-medicine-market-04400581" rel="noopener noreferrer" target="_blank">CIVL</a>.</div></div></article><article class="work-entry" data-outlet="J-Wire" data-section="policy" data-type="Authored article" id="work-045"><h4 class="work-title"><a class="article-title" href="https://www.jwire.com.au/australias-new-prostate-cancer-guidelines-have-a-message-for-jewish-men/" rel="noopener noreferrer" target="_blank">Australia’s New Prostate Cancer Guidelines Have a Message for Jewish Men</a></h4><div class="work-meta"><span class="work-outlet">J-Wire</span></div></article><article class="work-entry" data-outlet="The Jewish Independent" data-section="policy" data-type="Authored article" id="work-046"><h4 class="work-title"><a class="article-title" href="https://thejewishindependent.com.au/genetic-cancer-risk-family-communication/" rel="noopener noreferrer" target="_blank">We need to talk about cancer risk</a></h4><div class="work-meta"><span class="work-outlet">The Jewish Independent</span></div></article><article class="work-entry" data-outlet="JNS" data-section="policy" data-type="Authored article" id="work-066"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/the-next-medical-breakthrough-australia-loses-may-be-one-it-never-discovers" rel="noopener noreferrer" target="_blank">The Next Medical Breakthrough Australia Loses May Be One It Never Discovers</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="The Jewish Independent" data-section="policy" data-type="Authored article" id="work-076"><h4 class="work-title"><a class="article-title" href="https://thejewishindependent.com.au/palestinian-israeli-cancer-trial-referral/" rel="noopener noreferrer" target="_blank">My Vision for Palestinian Cancer Patients</a></h4><div class="work-meta"><span class="work-outlet">The Jewish Independent</span></div></article></div>
+</div>
+</section><section class="section" id="biotech">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">04 · Industry &amp; Technology</span>
+<h3>Biotechnology Industry &amp; Emerging Technologies</h3>
+</div>
+<p class="section-intro">Writing on biotechnology ecosystems, research translation, biomedical innovation, capability building and regional life-science strategy.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="Ynet News" data-section="biotech" data-type="Authored article" id="work-035"><h4 class="work-title"><a class="article-title" href="https://www.ynetnews.com/opinions-analysis/article/rjtjgd60ge" rel="noopener noreferrer" target="_blank">Could quantum computing threaten Israel’s biotechnology edge?</a></h4><div class="work-meta"><span class="work-outlet">Ynet News</span></div></article><article class="work-entry" data-outlet="The Scientist" data-section="biotech" data-type="Authored article" id="work-047"><h4 class="work-title"><a class="article-title" href="https://www.the-scientist.com/how-an-ai-crash-could-stall-quantum-drug-research-and-development-75362" rel="noopener noreferrer" target="_blank">How an AI Crash Could Stall Quantum Drug Research and Development</a></h4><div class="work-meta"><span class="work-outlet">The Scientist</span></div></article><article class="work-entry" data-outlet="The Scientist" data-section="biotech" data-type="Authored article" id="work-048"><h4 class="work-title"><a class="article-title" href="https://www.the-scientist.com/what-happens-to-drug-patents-when-ai-biotech-companies-fail-75310" rel="noopener noreferrer" target="_blank">What Happens to Drug Patents When AI Biotech Companies Fail?</a></h4><div class="work-meta"><span class="work-outlet">The Scientist</span></div></article><article class="work-entry" data-outlet="Globes" data-section="biotech" data-type="Authored article" id="work-049"><h4 class="work-title"><a class="article-title" href="https://en.globes.co.il/en/article-a-startups-new-drug-is-rejected-what-should-happen-next-1001564356" rel="noopener noreferrer" target="_blank">Investors Reject A Startup’s New Drug. What’s Next?</a></h4><div class="work-meta"><span class="work-outlet">Globes</span></div></article><article class="work-entry" data-outlet="Globes" data-section="biotech" data-type="Authored article" id="work-050"><h4 class="work-title"><a class="article-title" href="https://en.globes.co.il/en/article-germany-wants-to-make-medicines-in-space-its-israels-opportunity-1001566551" rel="noopener noreferrer" target="_blank">Germany Wants to Make Medicines in Space. It’s Israel’s Opportunity</a></h4><div class="work-meta"><span class="work-outlet">Globes</span></div></article><article class="work-entry" data-outlet="Globes" data-section="biotech" data-type="Authored article" id="work-051"><h4 class="work-title"><a class="article-title" href="https://en.globes.co.il/en/article-teaming-with-palestinians-could-keep-israeli-clinical-trials-competitive-1001561661" rel="noopener noreferrer" target="_blank">Teaming with Palestinians Could Keep Israeli Clinical Trials Competitive</a></h4><div class="work-meta"><span class="work-outlet">Globes</span></div></article><article class="work-entry" data-outlet="Globes" data-section="biotech" data-type="Authored article" id="work-052"><h4 class="work-title"><a class="article-title" href="https://en.globes.co.il/en/article-could-palestinian-pharma-companies-supply-israel-time-to-test-it-1001556892" rel="noopener noreferrer" target="_blank">Could Palestinian Pharma Companies Supply Israel? Time to Test It</a></h4><div class="work-meta"><span class="work-outlet">Globes</span></div></article><article class="work-entry" data-outlet="Ynet News" data-section="biotech" data-type="Authored article" id="work-055"><h4 class="work-title"><a class="article-title" href="https://www.ynetnews.com/opinions-analysis/article/bjx2uhz1qg" rel="noopener noreferrer" target="_blank">Kazakhstan’s pharmaceutical ambitions could shape Israel’s next chapter in the Abraham Accords</a></h4><div class="work-meta"><span class="work-outlet">Ynet News</span></div><div class="work-notes"><div class="placement">Also featured by <a href="https://qazinform.com/news/kazakhstan-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate-kazakhstans-pharmaceutical-ambitions-could-shape-israels-next-chapter-in-the-abraham-accords-3838a1" rel="noopener noreferrer" target="_blank">Qazinform — Kazakhstan’s National News Agency</a>.</div></div></article><article class="work-entry" data-outlet="The Jerusalem Strategic Tribune" data-section="biotech" data-type="Authored article" id="work-056"><h4 class="work-title"><a class="article-title" href="https://jstribune.com/why-israels-cancer-drug-industry-should-examine-jordans-nuclear-reactor/" rel="noopener noreferrer" target="_blank">Why Israel’s Cancer Drug Industry Should Examine Jordan’s Nuclear Reactor</a></h4><div class="work-meta"><span class="work-outlet">The Jerusalem Strategic Tribune</span></div></article><article class="work-entry" data-outlet="Jewish Journal" data-section="biotech" data-type="Authored article" id="work-059"><h4 class="work-title"><a class="article-title" href="https://jewishjournal.com/commentary/opinion/391584/israel-has-no-shortage-of-biomedical-startups-but-where-are-the-global-companies/" rel="noopener noreferrer" target="_blank">Israel Has No Shortage of Biomedical Startups, but Where Are the Global Companies?</a></h4><div class="work-meta"><span class="work-outlet">Jewish Journal</span></div></article><article class="work-entry" data-outlet="Jewish Journal" data-section="biotech" data-type="Authored article" id="work-060"><h4 class="work-title"><a class="article-title" href="https://jewishjournal.com/commentary/opinion/392271/israels-clinical-trial-illusion-testing-drugs-is-not-the-same-as-capturing-economic-value/" rel="noopener noreferrer" target="_blank">Israel's Clinical Trial Illusion: Testing Drugs Is Not the Same as Capturing Economic Value</a></h4><div class="work-meta"><span class="work-outlet">Jewish Journal</span></div></article><article class="work-entry" data-outlet="Jewish Journal" data-section="biotech" data-type="Authored article" id="work-061"><h4 class="work-title"><a class="article-title" href="https://jewishjournal.com/commentary/opinion/391773/israels-brain-drain-debate-is-asking-the-wrong-question/" rel="noopener noreferrer" target="_blank">Israel's Brain-Drain Debate Is Asking the Wrong Question</a></h4><div class="work-meta"><span class="work-outlet">Jewish Journal</span></div></article><article class="work-entry" data-outlet="JNS" data-section="biotech" data-type="Authored article" id="work-063"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/israeli-ai-companies-in-biopharma-r-d-are-not-leaving-israel" rel="noopener noreferrer" target="_blank">Israeli AI Companies in Biopharma R&amp;D Are Not Leaving Israel</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="Middle East Health" data-section="biotech" data-type="Authored article" id="work-071"><h4 class="work-title"><a class="article-title" href="https://middleeasthealth.com/from-discovery-to-medicine-abu-dhabis-advantage-could-be-timing/" rel="noopener noreferrer" target="_blank">From Discovery to Medicine: Abu Dhabi's Advantage Could Be Timing</a></h4><div class="work-meta"><span class="work-outlet">Middle East Health</span></div><div class="work-notes"><div class="placement">Also republished by <a href="https://thearabictimes.com/from-discovery-to-medicine-abu-dhabis-advantage-could-be-timing/" rel="noopener noreferrer" target="_blank">The Arabic Times</a>.</div><div class="placement">Secondary coverage: <a href="https://whereisalvar.com/abu-dhabi-life-sciences-research.html" rel="noopener noreferrer" target="_blank">Where Is Alvar — Abu Dhabi Life Sciences Research</a>.</div></div></article><article class="work-entry" data-outlet="Health Services Daily" data-section="biotech" data-type="Authored article" id="work-072"><h4 class="work-title"><a class="article-title" href="https://www.healthservicesdaily.com.au/turning-australias-cancer-research-into-medicines-and-global-companies/54693" rel="noopener noreferrer" target="_blank">Turning Australia’s Cancer Research Into Medicines and Global Companies</a></h4><div class="work-meta"><span class="work-outlet">Health Services Daily</span></div></article><article class="work-entry" data-outlet="NuclioNews" data-section="biotech" data-type="Authored article" id="work-077"><h4 class="work-title"><a class="article-title" href="https://nuclionews.com/article/the-cancer-medicine-potential-hidden-in-israel-and-moroccos-fertilizer-waste" rel="noopener noreferrer" target="_blank">The Cancer Medicine Potential Hidden in Israel and Morocco’s Fertilizer Waste</a></h4><div class="work-meta"><span class="work-outlet">NuclioNews</span></div></article></div>
+</div>
+</section><section class="section" id="commentary">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">05 · International Affairs</span>
+<h3>International Affairs, Diplomacy &amp; Economic Cooperation</h3>
+</div>
+<p class="section-intro">Broader public commentary on strategy, national capability, innovation and regional affairs beyond the core biomedical portfolio.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="Globes" data-section="commentary" data-type="Authored article" id="work-053"><h4 class="work-title"><a class="article-title" href="https://en.globes.co.il/en/article-israel-and-lebanon-must-not-miss-the-train-1001565956" rel="noopener noreferrer" target="_blank">Israel and Lebanon Must Not Miss the Train</a></h4><div class="work-meta"><span class="work-outlet">Globes</span></div></article><article class="work-entry" data-outlet="The Jerusalem Post" data-section="commentary" data-type="Authored article" id="work-054"><h4 class="work-title"><a class="article-title" href="https://www.jpost.com/opinion/article-916561" rel="noopener noreferrer" target="_blank">Israel's oil investment in Falklands puts Argentina ties to the test - opinion</a></h4><div class="work-meta"><span class="work-outlet">The Jerusalem Post</span></div><div class="work-notes"><div class="placement">Also republished by: <a href="https://jbiznews.com/israels-oil-investment-in-falklands-puts-argentina-ties-to-the-test-opinion/" rel="noopener noreferrer" target="_blank">JBizNews</a>.</div></div></article><article class="work-entry" data-outlet="The Jerusalem Strategic Tribune" data-section="commentary" data-type="Authored article" id="work-057"><h4 class="work-title"><a class="article-title" href="https://jstribune.com/israels-35-billion-gas-deal-needs-an-american-safety-net/" rel="noopener noreferrer" target="_blank">Israel’s $35 Billion Gas Deal Needs an American Safety Net</a></h4><div class="work-meta"><span class="work-outlet">The Jerusalem Strategic Tribune</span></div></article><article class="work-entry" data-outlet="The Algemeiner" data-section="commentary" data-type="Authored article" id="work-058"><h4 class="work-title"><a class="article-title" href="https://www.algemeiner.com/2026/11/16/beyond-abraham-accords-israels-caribbean-healthcare-opening/" rel="noopener noreferrer" target="_blank">Beyond Abraham Accords: Israel’s Caribbean Healthcare Opening</a></h4><div class="work-meta"><span class="work-outlet">The Algemeiner</span></div><div class="work-notes"><div class="placement">Polish-language republication: <a href="https://dzismis.com/2026/12/01/izraelska-medycyna-na-karaibach/" rel="noopener noreferrer" target="_blank">Reunion ’69 (Dziś Miś) — Polish-Jewish Diaspora Platform</a>.</div></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-062"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/israel-morocco-and-the-risks-highlighted-by-a-500-million-hospital-plan" rel="noopener noreferrer" target="_blank">Israel, Morocco and the Risks Highlighted by a $500 Million Hospital Plan</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div><div class="work-notes"><div class="placement">Also published in Spanish: <a href="https://www.jns.org/es/opinion/david-adler/israel-marruecos-y-los-riesgos-que-pone-de-manifiesto-un-proyecto-hospitalario-de-500-millones-de-dolares" rel="noopener noreferrer" target="_blank">Israel, Marruecos y los riesgos que pone de manifiesto un proyecto hospitalario de 500 millones de dólares</a>.</div></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-064"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/an-overlooked-opportunity-for-israel-and-saudi-arabia" rel="noopener noreferrer" target="_blank">An Overlooked Opportunity for Israel and Saudi Arabia</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-065"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/the-next-abraham-accords-should-formalize-what-has-already-been-built" rel="noopener noreferrer" target="_blank">The Next Abraham Accords Should Formalize What Has Already Been Built</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-067"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/dont-put-somalilands-saudi-livestock-trade-at-risk" rel="noopener noreferrer" target="_blank">Don’t Put Somaliland’s Saudi Livestock Trade at Risk</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-068"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/medicine-instead-of-missiles" rel="noopener noreferrer" target="_blank">Medicine Instead of Missiles</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-069"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/iran-brought-israel-and-albania-closer" rel="noopener noreferrer" target="_blank">Iran Brought Israel and Albania Closer</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div></article><article class="work-entry" data-outlet="JNS" data-section="commentary" data-type="Authored article" id="work-070"><h4 class="work-title"><a class="article-title" href="https://www.jns.org/opinion/david-adler/bolivia-has-restored-ties-with-israel-but-its-past-has-not-disappeared" rel="noopener noreferrer" target="_blank">Bolivia Has Restored Ties With Israel, but Its Past Has Not Disappeared</a></h4><div class="work-meta"><span class="work-outlet">JNS</span></div><div class="work-notes"><div class="placement">Also published in Spanish: <a href="https://www.jns.org/es/opinion/david-adler/bolivia-ha-restablecido-las-relaciones-con-israel-pero-su-pasado-no-ha-desaparecido" rel="noopener noreferrer" target="_blank">Bolivia ha restablecido las relaciones con Israel, pero su pasado no ha desaparecido</a>.</div></div></article><article class="work-entry" data-outlet="The Australian Jewish News" data-section="commentary" data-type="Authored article" id="work-073"><h4 class="work-title"><a class="article-title" href="https://www.australianjewishnews.com/australia-israel-medical-ties-need-follow-through/" rel="noopener noreferrer" target="_blank">Australia–Israel medical ties need follow-through</a></h4><div class="work-meta"><span class="work-outlet">The Australian Jewish News</span></div></article><article class="work-entry" data-outlet="J-Wire" data-section="commentary" data-type="Authored article" id="work-074"><h4 class="work-title"><a class="article-title" href="https://www.jwire.com.au/new-zealand-wants-more-innovation-why-is-its-agreement-with-israel-still-on-hold/" rel="noopener noreferrer" target="_blank">New Zealand Wants More Innovation. Why Is Its Agreement With Israel Still on Hold?</a></h4><div class="work-meta"><span class="work-outlet">J-Wire</span></div></article><article class="work-entry" data-outlet="J-Wire" data-section="commentary" data-type="Authored article" id="work-075"><h4 class="work-title"><a class="article-title" href="https://www.jwire.com.au/could-israels-next-ceasefire-be-with-al-jazeera/" rel="noopener noreferrer" target="_blank">Could Israel’s Next Ceasefire Be With Al Jazeera?</a></h4><div class="work-meta"><span class="work-outlet">J-Wire</span></div></article><h4 class="blog-heading">Strategic &amp; Public Commentary · The Times of Israel blog</h4><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-081"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/a-mossad-operation-against-cancer/" rel="noopener noreferrer" target="_blank">A Mossad Operation Against Cancer</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-082"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/pegasus-and-the-next-way-in/" rel="noopener noreferrer" target="_blank">Pegasus and the Next Way In</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-083"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/unit-8200-what-comes-after-the-signal/" rel="noopener noreferrer" target="_blank">Unit 8200: What Comes After the Signal?</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-084"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/when-the-iron-dome-chooses-not-to-engage/" rel="noopener noreferrer" target="_blank">When the Iron Dome Chooses Not to Engage</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-085"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/krav-maga-the-move-we-did-not-plan-for/" rel="noopener noreferrer" target="_blank">Krav Maga: The Move We Did Not Plan For</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-086"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/israels-brain-drain-time-for-a-scan-and-a-neurological-exam/" rel="noopener noreferrer" target="_blank">Israel's Brain Drain: Time for a Scan and a Neurological Exam?</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-087"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/operation-precision-aliyah/" rel="noopener noreferrer" target="_blank">Operation Precision Aliyah</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-088"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/taftefet-%D7%98%D7%A4%D7%98%D7%A4%D7%AA-where-should-israels-next-drop-go/" rel="noopener noreferrer" target="_blank">Taftefet (טפטפת): Where Should Israel's Next Drop Go?</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article><article class="work-entry" data-outlet="The Times of Israel" data-section="commentary" data-type="Blog commentary" id="work-089"><h4 class="work-title"><a class="article-title" href="https://blogs.timesofisrael.com/the-question-beresheet-left-on-the-moon/" rel="noopener noreferrer" target="_blank">The Question Beresheet Left on the Moon</a></h4><div class="work-meta"><span class="work-outlet">The Times of Israel</span><span class="work-kind">Blog commentary</span></div></article></div>
+</div>
+</section><section class="section soft" id="business">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">06 · Business &amp; Strategy</span>
+<h3>Business Leadership &amp; Decision-Making</h3>
+</div>
+<p class="section-intro">Writing that extends evidence-based decision principles beyond biomedicine into organizational strategy and leadership.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="The European Business Review" data-section="business" data-type="Authored article" id="work-078"><h4 class="work-title"><a class="article-title" href="https://www.europeanbusinessreview.com/your-next-big-decision-is-already-being-made/" rel="noopener noreferrer" target="_blank">Your Next Big Decision Is Already Being Made</a></h4><div class="work-meta"><span class="work-outlet">The European Business Review</span></div><div class="work-notes"><div class="placement">Also republished by <a href="https://www.europesays.com/europe/147277/" rel="noopener noreferrer" target="_blank">Europe Says</a>.</div></div></article><article class="work-entry" data-outlet="The European Business Review" data-section="business" data-type="Authored article" id="work-079"><h4 class="work-title"><a class="article-title" href="https://www.europeanbusinessreview.com/when-ai-discovers-more-than-it-was-asked-to-find/" rel="noopener noreferrer" target="_blank">When AI Discovers More Than It Was Asked to Find</a></h4><div class="work-meta"><span class="work-outlet">The European Business Review</span></div></article><article class="work-entry" data-outlet="The CEO Magazine" data-section="business" data-type="Authored article" id="work-080"><h4 class="work-title"><a class="article-title" href="https://the-ceo-magazine.com/the-founder-and-ceo-who-came-back-to-a-different-world/" rel="noopener noreferrer" target="_blank">The Founder and CEO Who Came Back to a Different World</a></h4><div class="work-meta"><span class="work-outlet">The CEO Magazine</span></div></article></div>
+</div>
+</section><section class="section" id="books">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">07 · Authored Works</span>
+<h3>Authored Books</h3>
+</div>
+</div>
+<div class="book-groups">
+<div class="book-group">
+<h4>Medicine, Fiction &amp; Interactive</h4>
+<ul class="book-list">
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-01"><a href="https://www.amazon.de/-/en/Where-Medicine-Scientific-Discoveries-Challenging/dp/B0HJDF7JQV" rel="noopener noreferrer" target="_blank"><strong>Where Is the Medicine?</strong>: Why Turning Scientific Discoveries Into Medicines Is Challenging</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-02"><a href="https://www.amazon.de/-/en/ANANKION-Thriller-Prof-David-Adler/dp/B0HL7W74XM" rel="noopener noreferrer" target="_blank"><strong>ANANKION</strong>: An AI Medical Thriller</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-03"><a href="https://www.amazon.de/-/en/Prof-David-Adler/dp/B0HLWV8SV9" rel="noopener noreferrer" target="_blank"><strong>Would You Take It?</strong>: A Social Prediction Game</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-04"><a href="https://www.amazon.de/-/en/Please-Sign-Here-Informed-Everyday/dp/B0HLXZRQT8/" rel="noopener noreferrer" target="_blank"><strong>Please Sign Here</strong>: 30 Informed Consent Forms for Everyday Life: The Risks, Benefits, and Side Effects Nobody Warned You About</a></li>
+</ul>
+</div>
+<div class="book-group">
+<h4>Ella and the Medicine Mystery</h4>
+<ul class="book-list">
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-05"><a href="https://www.amazon.de/dp/B0HJLZMTP5" rel="noopener noreferrer" target="_blank">How a Cancer Clue Can Become a Medicine</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-06"><a href="https://www.amazon.de/dp/B0HJN61261" rel="noopener noreferrer" target="_blank">How a Cancer Cell Hides from the Immune System</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-07"><a href="https://www.amazon.de/-/en/Ella-Medicine-Mystery-Cancer-Through/dp/B0HJRS9CTG" rel="noopener noreferrer" target="_blank">How Does a Cancer Cell Travel Through the Body</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-08"><a href="https://www.amazon.de/dp/B0HK29Q6BW" rel="noopener noreferrer" target="_blank">How Do Doctors Find Out What Kind of Cancer It Is</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-09"><a href="https://www.amazon.de/dp/B0HKH1B4CR" rel="noopener noreferrer" target="_blank">Why Do Cancer Cells Keep Growing</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-10"><a href="https://www.amazon.de/dp/B0HKSQ95CK" rel="noopener noreferrer" target="_blank">Why Do the Checkups Continue After Cancer Treatment</a></li>
+<li data-outlet="Amazon" data-section="books" data-type="Authored book" id="book-11"><a href="https://www.amazon.de/-/en/Ella-Medicine-Mystery-Doctors-Treatment/dp/B0HLBNSSBF" rel="noopener noreferrer" target="_blank">Why Do Doctors Use More Than One Cancer Treatment</a></li>
+</ul>
+</div>
+</div>
+<a class="amazon-link" href="https://www.amazon.com/stores/author/B0HJF7Z96C/allbooks" rel="noopener noreferrer" target="_blank">View Professor David Adler's Amazon Author Page ↗</a>
+</div>
+</section><section class="section soft" id="announcements">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="section-number">08 · News</span>
+<h3>News &amp; Announcements</h3>
+</div>
+<p class="section-intro">Corporate announcements are separated from independent media coverage to keep the distinction clear.</p>
+</div>
+<div class="editorial-grid"><article class="work-entry" data-outlet="BioSpace" data-section="announcements" data-type="Announcement" id="work-090"><h4 class="work-title"><a class="article-title" href="https://www.biospace.com/press-releases/pathora-appoints-professor-david-adler-and-aaron-perner-to-lead-u-s-expansion" rel="noopener noreferrer" target="_blank">PATHORA Appoints Professor David Adler and Aaron Perner to Lead U.S. Expansion</a></h4><div class="work-meta"><span class="work-outlet">BioSpace</span><span class="badge">Announcement</span></div></article></div>
+</div>
+</section></main>
+<footer>
+<div class="wrap footrow">
+<div>© 2026 Professor David Adler</div>
+<div class="note">This site is a focused record of 2026 publications, media and books. Primary works are counted once; selected credible translations, syndications, republications and secondary coverage are noted beneath the original item.</div>
+</div>
+</footer>
+<script>
 
-<section class="section soft" id="business">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">05 · Business &amp; Strategy</span>
-            <h3>Business &amp; Decision-Making</h3>
-          </div>
-          <p class="section-intro">Writing that extends evidence-based decision principles beyond biomedicine into organizational strategy and leadership.</p>
-        </div>
+(function(){'use strict';
+const index = {"International Journal of Oncology": [["work-001", "primary"]], "Applied Clinical Trials": [["work-002", "primary"]], "The Scientist": [["work-003", "primary"], ["work-047", "primary"], ["work-048", "primary"]], "Newsweek": [["work-004", "primary"], ["work-005", "primary"]], "Die Welt": [["work-004", "secondary"]], "Frankfurter Rundschau": [["work-004", "secondary"]], "Münchner Merkur": [["work-004", "secondary"]], "BuzzFeed Germany": [["work-004", "secondary"]], "AOL": [["work-004", "secondary"]], "Clinical Leader": [["work-006", "primary"], ["work-020", "primary"], ["work-021", "primary"], ["work-022", "primary"], ["work-023", "primary"]], "Drug Discovery Online": [["work-006", "secondary"], ["work-022", "secondary"], ["work-023", "secondary"]], "Ynet News": [["work-007", "primary"], ["work-035", "primary"], ["work-036", "primary"], ["work-055", "primary"]], "Consulate General of Israel in Guayaquil": [["work-007", "secondary"]], "Herencia Genética y Enfermedad": [["work-007", "secondary"]], "Middle East Health": [["work-008", "primary"], ["work-071", "primary"]], "The Arabic Times": [["work-008", "secondary"], ["work-071", "secondary"]], "DDW Online": [["work-009", "primary"]], "The Sun": [["work-010", "primary"]], "Vietnam.vn": [["work-011", "primary"]], "Pamfleti (Albania)": [["work-012", "primary"]], "Kthjell (Albania)": [["work-012", "secondary"]], "Somaliland Post": [["work-013", "primary"]], "Authority Magazine": [["work-014", "primary"]], "BioRegio STERN": [["work-015", "primary"]], "Winn Publications": [["work-016", "primary"]], "EACR Magazine / The Cancer Researcher": [["work-017", "primary"]], "The Medicine Maker": [["work-018", "primary"]], "RealClearScience": [["work-019", "primary"]], "MedPath": [["work-022", "secondary"]], "OPACC": [["work-022", "secondary"]], "Life Science Leader": [["work-024", "primary"], ["work-025", "primary"]], "PDA": [["work-024", "secondary"], ["work-025", "secondary"]], "pharmaphorum": [["work-026", "primary"]], "Clinical Lab Products": [["work-027", "primary"]], "STAT": [["work-028", "primary"]], "KFF Health News": [["work-028", "secondary"]], "LSE Impact of Social Sciences": [["work-029", "primary"]], "ScienceGeist": [["work-029", "secondary"]], "Washington Examiner": [["work-030", "primary"], ["work-031", "primary"], ["work-032", "primary"], ["work-033", "primary"], ["work-034", "primary"]], "The Well News": [["work-037", "primary"], ["work-038", "primary"], ["work-039", "primary"], ["work-040", "primary"]], "DC Journal / InsideSources": [["work-041", "primary"], ["work-042", "primary"]], "Reagan-Udall Foundation for the FDA": [["work-041", "secondary"]], "Antigo Journal": [["work-041", "secondary"]], "Makronom": [["work-043", "primary"]], "Daily Montanan": [["work-044", "primary"]], "News From The States": [["work-044", "secondary"]], "Yahoo Finance": [["work-044", "secondary"]], "CIVL": [["work-044", "secondary"]], "J-Wire": [["work-045", "primary"], ["work-074", "primary"], ["work-075", "primary"]], "The Jewish Independent": [["work-046", "primary"], ["work-076", "primary"]], "Globes": [["work-049", "primary"], ["work-050", "primary"], ["work-051", "primary"], ["work-052", "primary"], ["work-053", "primary"]], "The Jerusalem Post": [["work-054", "primary"]], "JBizNews": [["work-054", "secondary"]], "Qazinform — Kazakhstan’s National News Agency": [["work-055", "secondary"]], "The Jerusalem Strategic Tribune": [["work-056", "primary"], ["work-057", "primary"]], "The Algemeiner": [["work-058", "primary"]], "Reunion ’69 (Dziś Miś) — Polish-Jewish Diaspora Platform": [["work-058", "secondary"]], "Jewish Journal": [["work-059", "primary"], ["work-060", "primary"], ["work-061", "primary"]], "JNS": [["work-062", "primary"], ["work-063", "primary"], ["work-064", "primary"], ["work-065", "primary"], ["work-066", "primary"], ["work-067", "primary"], ["work-068", "primary"], ["work-069", "primary"], ["work-070", "primary"]], "Where Is Alvar — Abu Dhabi Life Sciences Research": [["work-071", "secondary"]], "Health Services Daily": [["work-072", "primary"]], "The Australian Jewish News": [["work-073", "primary"]], "NuclioNews": [["work-077", "primary"]], "The European Business Review": [["work-078", "primary"], ["work-079", "primary"]], "Europe Says": [["work-078", "secondary"]], "The CEO Magazine": [["work-080", "primary"]], "The Times of Israel": [["work-081", "primary"], ["work-082", "primary"], ["work-083", "primary"], ["work-084", "primary"], ["work-085", "primary"], ["work-086", "primary"], ["work-087", "primary"], ["work-088", "primary"], ["work-089", "primary"]], "BioSpace": [["work-090", "primary"]], "Amazon": [["book-01", "primary"], ["book-02", "primary"], ["book-03", "primary"], ["book-04", "primary"], ["book-05", "primary"], ["book-06", "primary"], ["book-07", "primary"], ["book-08", "primary"], ["book-09", "primary"], ["book-10", "primary"], ["book-11", "primary"]]};
+const panel=document.getElementById('outlet-results'),heading=document.getElementById('outlet-result-title'),list=document.getElementById('outlet-result-list');
+let previous=null;
+function scrollToPanel(el){el.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+function show(outlet,link){
+ if(previous)previous.setAttribute('aria-expanded','false');previous=link;link.setAttribute('aria-expanded','true');heading.textContent=outlet;list.replaceChildren();
+ const groupNames=['External recognition & media coverage','Authored publications','Blog commentary','Authored books','News & announcements','Supplementary coverage & republications'];const groups=groupNames.map(()=>[]);
+ for(const [id,kind] of index[outlet]){const original=document.getElementById(id);if(!original)continue;const type=original.dataset.type,sec=original.dataset.section;
+ const group=kind==='secondary'?5:sec==='media'?0:sec==='books'?3:sec==='announcements'?4:type==='Blog commentary'?2:1;groups[group].push(original);}
+ groups.forEach((items,i)=>{if(!items.length)return;const h=document.createElement('h5');h.textContent=groupNames[i];list.append(h);items.forEach(original=>{let c;if(original.tagName==='LI'){c=document.createElement('div');c.className='book-result';c.append(original.querySelector('a').cloneNode(true));}else{c=original.cloneNode(true);c.removeAttribute('id');} const context=document.createElement('div');context.className='result-context';const section=document.getElementById(original.dataset.section);context.textContent=section.querySelector('h3').textContent;const jump=document.createElement('a');jump.href='#'+original.id;jump.textContent=' · In full portfolio';context.append(jump);c.append(context);list.append(c);});});
+ panel.hidden=false;heading.focus({preventScroll:true});scrollToPanel(panel);
+}
+document.querySelectorAll('.publisher-link').forEach(link=>link.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();show(link.dataset.publisher,link);}));
+document.getElementById('close-outlet').addEventListener('click',()=>{panel.hidden=true;list.replaceChildren();if(previous){previous.setAttribute('aria-expanded','false');previous.focus();scrollToPanel(previous);previous=null;}});
+})();
 
-        <div class="outlet-grid">
-          <article class="outlet full">
-            <div class="outlet-name">The European Business Review</div>
-            <ul class="article-list">
-              <li>
-                <a class="article-title" href="https://www.europeanbusinessreview.com/your-next-big-decision-is-already-being-made/" target="_blank" rel="noopener noreferrer">Your Next Big Decision Is Already Being Made</a>
-                <div class="placement">Also republished by <a href="https://www.europesays.com/europe/147277/" target="_blank" rel="noopener noreferrer">Europe Says</a>.</div>
-              </li>
-              <li><a class="article-title" href="https://www.europeanbusinessreview.com/when-ai-discovers-more-than-it-was-asked-to-find/" target="_blank" rel="noopener noreferrer">When AI Discovers More Than It Was Asked to Find</a></li>
-            </ul>
-          </article>
-
-          <article class="outlet full">
-            <div class="outlet-name">The CEO Magazine</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://the-ceo-magazine.com/the-founder-and-ceo-who-came-back-to-a-different-world/" target="_blank" rel="noopener noreferrer">The Founder and CEO Who Came Back to a Different World</a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-<section class="section" id="commentary">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">06 · Broader Commentary</span>
-            <h3>Strategic &amp; Public Commentary</h3>
-          </div>
-          <p class="section-intro">Broader public commentary on strategy, national capability, innovation and regional affairs beyond the core biomedical portfolio.</p>
-        </div>
-
-        <div class="outlet-grid">
-          <article class="outlet full">
-            <div class="outlet-name">The Times of Israel</div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/a-mossad-operation-against-cancer/" target="_blank" rel="noopener noreferrer">A Mossad Operation Against Cancer</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/pegasus-and-the-next-way-in/" target="_blank" rel="noopener noreferrer">Pegasus and the Next Way In</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/unit-8200-what-comes-after-the-signal/" target="_blank" rel="noopener noreferrer">Unit 8200: What Comes After the Signal?</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/when-the-iron-dome-chooses-not-to-engage/" target="_blank" rel="noopener noreferrer">When the Iron Dome Chooses Not to Engage</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/krav-maga-the-move-we-did-not-plan-for/" target="_blank" rel="noopener noreferrer">Krav Maga: The Move We Did Not Plan For</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/israels-brain-drain-time-for-a-scan-and-a-neurological-exam/" target="_blank" rel="noopener noreferrer">Israel's Brain Drain: Time for a Scan and a Neurological Exam?</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/operation-precision-aliyah/" target="_blank" rel="noopener noreferrer">Operation Precision Aliyah</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/taftefet-%D7%98%D7%A4%D7%98%D7%A4%D7%AA-where-should-israels-next-drop-go/" target="_blank" rel="noopener noreferrer">Taftefet (טפטפת): Where Should Israel's Next Drop Go?</a></li>
-              <li><a class="article-title" href="https://blogs.timesofisrael.com/the-question-beresheet-left-on-the-moon/" target="_blank" rel="noopener noreferrer">The Question Beresheet Left on the Moon</a></li>
-            </ul>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-<section class="section soft" id="announcements">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">07 · News</span>
-            <h3>News &amp; Announcements</h3>
-          </div>
-          <p class="section-intro">Corporate announcements are separated from independent media coverage to keep the distinction clear.</p>
-        </div>
-
-        <div class="outlet-grid">
-          <article class="outlet full">
-            <div class="outlet-name">BioSpace <span class="badge">Announcement</span></div>
-            <ul class="article-list">
-              <li><a class="article-title" href="https://www.biospace.com/press-releases/pathora-appoints-professor-david-adler-and-aaron-perner-to-lead-u-s-expansion" target="_blank" rel="noopener noreferrer">PATHORA Appoints Professor David Adler and Aaron Perner to Lead U.S. Expansion</a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-<section class="section" id="books">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-number">08 · Authored Works</span>
-            <h3>Books</h3>
-          </div>
-          
-        </div>
-
-        <div class="book-groups">
-          <div class="book-group">
-            <h4>Medicine, Fiction &amp; Interactive</h4>
-            <ul class="book-list">
-              <li><a href="https://www.amazon.de/-/en/Where-Medicine-Scientific-Discoveries-Challenging/dp/B0HJDF7JQV" target="_blank" rel="noopener noreferrer"><strong>Where Is the Medicine?</strong>: Why Turning Scientific Discoveries Into Medicines Is Challenging</a></li>
-              <li><a href="https://www.amazon.de/-/en/ANANKION-Thriller-Prof-David-Adler/dp/B0HL7W74XM" target="_blank" rel="noopener noreferrer"><strong>ANANKION</strong>: An AI Medical Thriller</a></li>
-              <li><a href="https://www.amazon.de/-/en/Prof-David-Adler/dp/B0HLWV8SV9" target="_blank" rel="noopener noreferrer"><strong>Would You Take It?</strong>: A Social Prediction Game</a></li>
-              <li><a href="https://www.amazon.de/-/en/Please-Sign-Here-Informed-Everyday/dp/B0HLXZRQT8/" target="_blank" rel="noopener noreferrer"><strong>Please Sign Here</strong>: 30 Informed Consent Forms for Everyday Life: The Risks, Benefits, and Side Effects Nobody Warned You About</a></li>
-            </ul>
-          </div>
-
-          <div class="book-group">
-            <h4>Ella and the Medicine Mystery</h4>
-            <ul class="book-list">
-              <li><a href="https://www.amazon.de/dp/B0HJLZMTP5" target="_blank" rel="noopener noreferrer">How a Cancer Clue Can Become a Medicine</a></li>
-              <li><a href="https://www.amazon.de/dp/B0HJN61261" target="_blank" rel="noopener noreferrer">How a Cancer Cell Hides from the Immune System</a></li>
-              <li><a href="https://www.amazon.de/-/en/Ella-Medicine-Mystery-Cancer-Through/dp/B0HJRS9CTG" target="_blank" rel="noopener noreferrer">How Does a Cancer Cell Travel Through the Body</a></li>
-              <li><a href="https://www.amazon.de/dp/B0HK29Q6BW" target="_blank" rel="noopener noreferrer">How Do Doctors Find Out What Kind of Cancer It Is</a></li>
-              <li><a href="https://www.amazon.de/dp/B0HKH1B4CR" target="_blank" rel="noopener noreferrer">Why Do Cancer Cells Keep Growing</a></li>
-              <li><a href="https://www.amazon.de/dp/B0HKSQ95CK" target="_blank" rel="noopener noreferrer">Why Do the Checkups Continue After Cancer Treatment</a></li>
-              <li><a href="https://www.amazon.de/-/en/Ella-Medicine-Mystery-Doctors-Treatment/dp/B0HLBNSSBF" target="_blank" rel="noopener noreferrer">Why Do Doctors Use More Than One Cancer Treatment</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <a class="amazon-link" href="https://www.amazon.com/stores/author/B0HJF7Z96C/allbooks" target="_blank" rel="noopener noreferrer">View Professor David Adler's Amazon Author Page ↗</a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="wrap footrow">
-      <div>© 2026 Professor David Adler</div>
-      <div class="note">This site is a focused record of 2026 publications, media and books. Primary works are counted once; selected credible translations, syndications, republications and secondary coverage are noted beneath the original item.</div>
-    </div>
-  </footer>
+</script>
 </body>
 </html>
